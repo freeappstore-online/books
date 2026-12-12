@@ -62,10 +62,6 @@
   "offline.saved": "✓ Saved offline",
 
   "catalog.heading": "{name}: read or listen to classic books for free",
-  "catalog.hero": "Discover Books,",
-  "catalog.heroAccent": "Read or Listen",
-  "catalog.intro": "Read any book in the catalog for free. Books marked Audiobook can also be listened to, with the text following along.",
-  "catalog.searchPlaceholder": "Search books, authors, genres, topics...",
   "catalog.searchLabel": "Search books",
   "catalog.categories": "Categories",
   "catalog.allCategories": "All",
@@ -91,7 +87,7 @@
   "catalog.continueReading": "Continue reading {title}",
   "catalog.audiobook": "Audiobook",
   "catalog.audiobookPartial": "Audiobook · {narrated}/{chapters} ch",
-  "catalog.footer": "Part of FreeAppStore — free forever",
+  "catalog.footer": "FreeAppStore",
 
   "favorites.toggle": "Favorite: {title}",
   "favorites.empty": "Tap the heart on a book to keep it here.",

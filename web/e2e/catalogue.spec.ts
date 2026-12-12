@@ -77,3 +77,26 @@ test('a category narrows the list, is in the URL, and survives going back (books
   await page.getByLabel('Search books').fill('kids')
   await expect(listed(page)).toHaveCount(4)
 })
+
+test('the top bar searches the catalogue from any page (books#71)', async ({ page }) => {
+  await page.goto('/settings')
+  const search = page.locator('header').getByLabel('Search books')
+  await search.fill('dracula')
+  await search.press('Enter')
+  await expect(page).toHaveURL(/\/\?q=dracula$/)
+  await expect(search).toHaveValue('dracula')
+  await expect(listed(page)).toHaveCount(1)
+  // Typed quickly, nothing is lost while the URL catches up
+  await search.fill('')
+  await search.pressSequentially('pride and prejudice')
+  await expect(search).toHaveValue('pride and prejudice')
+  await expect(listed(page)).toHaveCount(1)
+  // The search survives going back from a book; the logo clears it
+  await listed(page).first().click()
+  await page.waitForSelector('article h2')
+  await page.goBack()
+  await expect(search).toHaveValue('pride and prejudice')
+  await page.locator('header').getByRole('link', { name: 'Books', exact: true }).click()
+  await expect(search).toHaveValue('')
+  await expect.poll(() => listed(page).count()).toBeGreaterThan(1)
+})

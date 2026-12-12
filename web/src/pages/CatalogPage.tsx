@@ -14,7 +14,6 @@ import { preparedCount, usePreparedManifest } from '../hooks/preparedAudio'
 import { useOfflineBooks, useOnline, usePlayableManifest } from '../hooks/offlineBooks'
 
 export function CatalogPage() {
-  const [search, setSearch] = useState('')
   const [genre, setGenre] = useState<string>('')
   const [tag, setTag] = useState<string>('')
   const [sort, setSort] = useState<'title' | 'author' | 'year'>('title')
@@ -25,6 +24,8 @@ export function CatalogPage() {
     else p.delete(name)
     return p
   }, { replace: true })
+  // Typed in the top bar (components/CatalogSearch.tsx)
+  const search = params.get('q') ?? ''
   const audioOnly = params.get('audio') === '1'
   const setAudioOnly = (on: boolean) => setParam('audio', on ? '1' : null)
   const category = CATEGORIES.find(c => c === params.get('category')) ?? null
@@ -95,63 +96,12 @@ export function CatalogPage() {
       <NavBar />
 
       <main>
-      {/* The page's h1 comes first for screen readers; the Continue shelf is shown above the hero */}
+      {/* For screen readers and search engines */}
       <h1 className="sr-only">{t('catalog.heading', { name: EDITION.name })}</h1>
-      <ContinueShelf entries={entries} dim={dim} />
+      {!filtering && <ContinueShelf entries={entries} dim={dim} />}
 
-      <section className="px-4 md:px-6 py-10 md:py-16 max-w-6xl mx-auto">
+      <section className="px-4 md:px-6 py-6 md:py-8 max-w-6xl mx-auto">
         <div>
-          <h2 className="text-3xl sm:text-5xl md:text-6xl font-display leading-tight mb-3 md:mb-4">
-            {t('catalog.hero')}<br />
-            <span className="text-accent italic">{t('catalog.heroAccent')}</span>
-          </h2>
-          <p className="text-base md:text-xl text-text-muted max-w-2xl mb-6 md:mb-8">
-            {t('catalog.intro')}
-          </p>
-
-          <div className="space-y-3 md:space-y-0 md:flex md:flex-wrap md:gap-3 mb-4">
-            <input
-              type="text"
-              value={search}
-              onChange={e => setSearch(e.target.value)}
-              placeholder={t('catalog.searchPlaceholder')}
-              aria-label={t('catalog.searchLabel')}
-              aria-keyshortcuts="/"
-              data-shortcut="search"
-              className="w-full md:flex-1 md:min-w-64 bg-surface border border-border rounded-lg px-4 py-3 text-text placeholder-text-dim focus:border-accent transition"
-            />
-            <div className="flex flex-wrap gap-2">
-              <select
-                value={genre}
-                onChange={e => setGenre(e.target.value)}
-                aria-label={t('catalog.genre')}
-                className="flex-1 md:flex-none bg-surface border border-border rounded-lg px-3 py-3 text-text text-base md:text-sm"
-              >
-                <option value="">{t('catalog.allGenres')}</option>
-                {GENRES.map(g => <option key={g} value={g}>{LOCALE.genre(g)}</option>)}
-              </select>
-              <select
-                value={sort}
-                onChange={e => setSort(e.target.value as 'title' | 'author' | 'year')}
-                aria-label={t('catalog.sort')}
-                className="flex-1 md:flex-none bg-surface border border-border rounded-lg px-3 py-3 text-text text-base md:text-sm"
-              >
-                <option value="title">{t('catalog.byTitle')}</option>
-                <option value="author">{t('catalog.byAuthor')}</option>
-                <option value="year">{t('catalog.byYear')}</option>
-              </select>
-              <button
-                onClick={() => setAudioOnly(!audioOnly)}
-                aria-pressed={audioOnly}
-                className={`shrink-0 rounded-lg px-3 py-3 text-base md:text-sm font-semibold border transition ${
-                  audioOnly ? 'bg-accent border-accent text-btn-text' : 'bg-surface border-border text-text hover:border-accent'
-                }`}
-              >
-                {t('catalog.audiobooks')}
-              </button>
-            </div>
-          </div>
-
           {/* Phones: each row scrolls sideways, so 40 px chips don't push the books down */}
           {CATEGORIES.length > 0 && (
             <div role="group" aria-label={t('catalog.categories')} className="flex gap-2 overflow-x-auto -mx-4 px-4 mb-3 md:mx-0 md:px-0 md:flex-wrap md:overflow-visible">
@@ -189,6 +139,37 @@ export function CatalogPage() {
                 {t}
               </button>
             ))}
+          </div>
+
+          <div className="flex flex-wrap gap-2 mt-4">
+            <select
+              value={genre}
+              onChange={e => setGenre(e.target.value)}
+              aria-label={t('catalog.genre')}
+              className="flex-1 w-0 min-w-28 md:w-auto md:flex-none bg-surface border border-border rounded-lg px-3 py-2 min-h-10 text-text text-base md:text-sm"
+            >
+              <option value="">{t('catalog.allGenres')}</option>
+              {GENRES.map(g => <option key={g} value={g}>{LOCALE.genre(g)}</option>)}
+            </select>
+            <select
+              value={sort}
+              onChange={e => setSort(e.target.value as 'title' | 'author' | 'year')}
+              aria-label={t('catalog.sort')}
+              className="flex-1 w-0 min-w-28 md:w-auto md:flex-none bg-surface border border-border rounded-lg px-3 py-2 min-h-10 text-text text-base md:text-sm"
+            >
+              <option value="title">{t('catalog.byTitle')}</option>
+              <option value="author">{t('catalog.byAuthor')}</option>
+              <option value="year">{t('catalog.byYear')}</option>
+            </select>
+            <button
+              onClick={() => setAudioOnly(!audioOnly)}
+              aria-pressed={audioOnly}
+              className={`shrink-0 rounded-lg px-3 py-2 min-h-10 text-base md:text-sm font-semibold border transition ${
+                audioOnly ? 'bg-accent border-accent text-btn-text' : 'bg-surface border-border text-text hover:border-accent'
+              }`}
+            >
+              {t('catalog.audiobooks')}
+            </button>
           </div>
         </div>
       </section>

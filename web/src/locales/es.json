@@ -62,10 +62,6 @@
   "offline.saved": "✓ Guardado sin conexión",
 
   "catalog.heading": "{name}: lee o escucha libros clásicos gratis",
-  "catalog.hero": "Descubre libros,",
-  "catalog.heroAccent": "léelos o escúchalos",
-  "catalog.intro": "Lee gratis cualquier libro del catálogo. Los que llevan la marca Audiolibro también se pueden escuchar, con el texto acompañando la narración.",
-  "catalog.searchPlaceholder": "Busca libros, autores, géneros, temas…",
   "catalog.searchLabel": "Buscar libros",
   "catalog.categories": "Categorías",
   "catalog.allCategories": "Todas",
@@ -91,7 +87,7 @@
   "catalog.continueReading": "Seguir leyendo {title}",
   "catalog.audiobook": "Audiolibro",
   "catalog.audiobookPartial": "Audiolibro · {narrated}/{chapters} cap.",
-  "catalog.footer": "Parte de FreeAppStore: gratis para siempre",
+  "catalog.footer": "FreeAppStore",
 
   "favorites.toggle": "Favorito: {title}",
   "favorites.empty": "Toca el corazón de un libro para guardarlo aquí.",

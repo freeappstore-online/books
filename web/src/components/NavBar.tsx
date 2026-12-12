@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { CatalogSearch } from './CatalogSearch'
 import { HeartIcon } from './FavoriteButton'
 import { useOnline } from '../hooks/offlineBooks'
 import { EDITION } from '../data/edition'
@@ -40,11 +41,11 @@ export function NavBar({ title, subtitle, actions }: Props) {
 
   return (
     <header className="relative border-b border-border px-4 md:px-6 py-2.5 md:py-3">
-      {/* Phones: the logo, then the labelled navigation on a row of its own. In the reader, up to lg:
+      {/* Phones: the logo and search, then the labelled navigation on a row of its own. In the reader, up to lg:
           logo, title and icons, then the actions on a row of their own */}
       <div className={`flex flex-wrap items-center gap-x-3 gap-y-2 ${compact ? 'lg:flex-nowrap' : ''}`}>
         {/* Only a title may shrink (it truncates): without one the logo would slide under the Offline badge */}
-        <div className={`flex flex-1 items-center gap-3 md:gap-5 ${compact ? 'min-w-0' : 'min-w-fit'}`}>
+        <div className={`flex items-center gap-3 md:gap-5 ${compact ? 'flex-1 min-w-0' : 'shrink-0'}`}>
           {/* Logo: always visible, always links home */}
           <Link to="/" aria-current={pathname === '/' ? 'page' : undefined} className="min-h-10 inline-flex items-center text-lg md:text-xl font-display hover:text-accent transition shrink-0">
             {EDITION.name}
@@ -62,6 +63,8 @@ export function NavBar({ title, subtitle, actions }: Props) {
           )}
         </div>
 
+        {!compact && <CatalogSearch />}
+
         {!online && (
           <span className="shrink-0 px-2 py-1 rounded-full text-[11px] font-semibold bg-warning/15 text-warning" title={t('nav.offlineHint')}>
             {t('nav.offline')}
@@ -70,7 +73,7 @@ export function NavBar({ title, subtitle, actions }: Props) {
 
         <nav
           aria-label={t('nav.main')}
-          className={compact ? 'flex shrink-0' : 'w-full md:w-auto grid grid-cols-[repeat(auto-fit,minmax(4.25rem,1fr))] md:flex gap-1'}
+          className={compact ? 'flex shrink-0' : 'w-full md:w-auto md:ml-auto grid grid-cols-[repeat(auto-fit,minmax(4.25rem,1fr))] md:flex gap-1'}
         >
           {/* In the reader a heart marks the book, so a second one leading to Favorites would be mistaken for it */}
           {ITEMS.filter(({ to }) => !compact || to !== '/favorites').map(({ to, label, icon }) => {
