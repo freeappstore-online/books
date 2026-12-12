@@ -10,7 +10,7 @@ const listed = (page: import('@playwright/test').Page) =>
 
 test('Audiobooks filters the list to narrated books, combines with search, and survives going back', async ({ page }) => {
   await page.goto('/')
-  await page.getByRole('heading', { name: 'Audiobooks', exact: true }).waitFor()
+  await page.locator('main a').filter({ hasText: 'Audiobook' }).first().waitFor()
   const all = await listed(page).count()
   expect(all).toBeGreaterThan(1)
 
@@ -37,13 +37,6 @@ test('Audiobooks filters the list to narrated books, combines with search, and s
   await page.getByRole('button', { name: 'Audiobooks', exact: true }).click()
   await expect(page).not.toHaveURL(/audio=1/)
   await expect(listed(page)).toHaveCount(all)
-})
-
-test('"See all audiobooks" on the shelf turns the filter on', async ({ page }) => {
-  await page.goto('/')
-  await page.getByRole('button', { name: 'See all audiobooks' }).click()
-  await expect(page.getByRole('button', { name: 'Audiobooks', exact: true })).toHaveAttribute('aria-pressed', 'true')
-  await expect(listed(page)).toHaveCount(1)
 })
 
 test('a partly narrated book says how many chapters can be heard', async ({ context, baseURL, page }) => {
@@ -99,4 +92,16 @@ test('the top bar searches the catalogue from any page (books#71)', async ({ pag
   await page.locator('header').getByRole('link', { name: 'Browse books', exact: true }).click()
   await expect(search).toHaveValue('')
   await expect.poll(() => listed(page).count()).toBeGreaterThan(1)
+})
+
+test('the front page starts with the books: no shelves, and a compact filter bar (books#73)', async ({ page, isMobile }) => {
+  await page.addInitScript(() => localStorage.setItem('bp-reading-progress', JSON.stringify({
+    dracula: { chapterIdx: 2, totalChapters: 27, scroll: 0.5, fraction: 0.2, lastRead: 1 },
+  })))
+  await page.goto('/')
+  await expect(page.locator('main section')).toHaveCount(1)
+  // Beneath the top bar and the filters, the first book is well within the first screen
+  expect((await listed(page).first().boundingBox())!.y).toBeLessThan(isMobile ? 260 : 200)
+  await page.getByLabel('Topic').selectOption('american')
+  await expect(listed(page)).toHaveCount(4)
 })

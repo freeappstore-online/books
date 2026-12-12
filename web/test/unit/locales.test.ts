@@ -51,7 +51,7 @@ describe('formatting', () => {
   it('fills placeholders, writing numbers in the language', () => {
     expect(english.t('player.rate', { rate: 1.25 })).toBe('1.25x')
     expect(spanish.t('player.rate', { rate: 1.25 })).toBe('1,25x')
-    expect(english.t('catalog.removeFilter', { tag: 'ghost story' })).toBe('Remove filter: ghost story')
+    expect(english.t('favorites.toggle', { title: 'Emma' })).toBe('Favorite: Emma')
   })
 
   it('picks the plural form by count', () => {

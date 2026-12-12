@@ -5,14 +5,12 @@ import { t } from '../locales'
 
 interface Props {
   book: CatalogBook
-  size?: 'sm' | 'md' | 'lg'
+  size: 'xs' | 'sm'
 }
 
 const sizes = {
+  xs: { w: 'w-14', h: 'h-20', title: 'text-[8px]', author: 'text-[7px]' },
   sm: { w: 'w-20 sm:w-28', h: 'h-28 sm:h-40', title: 'text-xs', author: 'text-[10px]' },
-  md: { w: 'w-36', h: 'h-52', title: 'text-sm', author: 'text-xs' },
-  // Grid covers: shrink to the column on phones (a fixed 12rem overlapped the next one)
-  lg: { w: 'w-full max-w-48', h: 'aspect-[12/17]', title: 'text-base', author: 'text-sm' },
 }
 
 /** The book's self-hosted Gutenberg cover, or null if it has none. The service worker
@@ -21,12 +19,12 @@ export function coverUrl(id: string): string | null {
   return COVERS.has(id) ? `/covers/${id}.webp` : null
 }
 
-export function BookCover({ book, size = 'md' }: Props) {
+export function BookCover({ book, size }: Props) {
   const s = sizes[size]
   const [failed, setFailed] = useState(false)
   const src = failed ? null : coverUrl(book.id)
   return (
-    <div className={`${s.w} ${s.h} rounded-lg bg-gradient-to-br ${book.coverGradient} relative overflow-hidden flex flex-col justify-end p-3 shadow-lg group-hover:shadow-xl transition-shadow`}>
+    <div className={`${s.w} ${s.h} rounded-lg bg-gradient-to-br ${book.coverGradient} relative overflow-hidden flex flex-col justify-end ${size === 'xs' ? 'shrink-0 p-1' : 'p-3'} shadow-lg group-hover:shadow-xl transition-shadow`}>
       <div className="absolute inset-0 opacity-10" style={{
         backgroundImage: `repeating-linear-gradient(0deg, transparent, transparent 20px, ${book.coverAccent}22 20px, ${book.coverAccent}22 21px)`,
       }} />

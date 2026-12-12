@@ -21,7 +21,7 @@ for (const theme of ['light', 'dark', 'sepia'] as const) {
 
     test('catalogue, My books and Settings', async ({ page }) => {
       await page.goto('/')
-      await page.waitForSelector('text=Audiobooks')
+      await page.waitForSelector('main a:has-text("Audiobook")')
       await clean(page, 'catalogue')
       await page.goto('/?category=children')
       await page.getByRole('button', { name: /^Favorite: / }).first().click()

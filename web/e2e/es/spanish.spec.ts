@@ -70,7 +70,7 @@ test('an edition in Spanish shows no English, and axe finds nothing', async ({ p
   // Catalogue
   await page.goto('/')
   await expect(page.locator('html')).toHaveAttribute('lang', 'es')
-  await expect(page.getByRole('heading', { name: 'Audiolibros', exact: true })).toBeVisible()
+  await expect(page.locator('main a').filter({ hasText: 'Audiolibro' })).toBeVisible()
   await check('catálogo')
   await page.getByRole('button', { name: 'Audiolibros', exact: true }).click()
   await expect(page.getByRole('heading', { name: '1 audiolibro', exact: true })).toBeVisible()

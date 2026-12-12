@@ -70,13 +70,13 @@ test('plays the narrated chapters without read-along, passes over the rest, whic
   await expect(headerPlay(page)).toBeVisible()
   await expect(page.locator('[title="Click to start listening from here"]')).toHaveCount(1)
 
-  // The catalogue lists it as an audiobook; Continue resumes its narration
+  // The catalogue lists it as an audiobook; My books resumes its narration
   await page.goto('/')
-  const audiobooks = page.locator('section', { has: page.getByRole('heading', { name: 'Audiobooks' }) })
-  await expect(audiobooks.locator(`a[href="/read/${PARTIAL}/"]`)).toBeVisible()
-  const shelf = page.locator('section[aria-labelledby="continue-heading"]')
+  await expect(page.locator(`main a[href="/read/${PARTIAL}/"]`)).toContainText('Audiobook')
+  await page.goto('/library')
+  const shelf = page.locator('section', { has: page.getByRole('heading', { name: 'In progress', exact: true }) })
   // Shows where it was read last (chapter 1); Listen resumes the narration where it stopped
-  await expect(shelf).toContainText(`Ch 1/${partial.chapters.length}`)
+  await expect(shelf).toContainText(`Chapter 1 of ${partial.chapters.length}`)
   await shelf.getByRole('button', { name: 'Listen', exact: true }).click()
   await expectPlaying(page, LAST)
   expect(errors).toEqual([])
