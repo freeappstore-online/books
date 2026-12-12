@@ -91,12 +91,12 @@ test('the top bar searches the catalogue from any page (books#71)', async ({ pag
   await search.pressSequentially('pride and prejudice')
   await expect(search).toHaveValue('pride and prejudice')
   await expect(listed(page)).toHaveCount(1)
-  // The search survives going back from a book; the logo clears it
+  // The search survives going back from a book; the home button clears it
   await listed(page).first().click()
   await page.waitForSelector('article h2')
   await page.goBack()
   await expect(search).toHaveValue('pride and prejudice')
-  await page.locator('header').getByRole('link', { name: 'Books', exact: true }).click()
+  await page.locator('header').getByRole('link', { name: 'Browse books', exact: true }).click()
   await expect(search).toHaveValue('')
   await expect.poll(() => listed(page).count()).toBeGreaterThan(1)
 })

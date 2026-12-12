@@ -11,7 +11,7 @@ export function CatalogSearch() {
   const [text, setText] = useState(q)
   const inputRef = useRef<HTMLInputElement>(null)
 
-  // Changed from outside, e.g. cleared by the logo. While typing, the URL lags behind the field.
+  // Changed from outside, e.g. cleared by the home button. While typing, the URL lags behind the field.
   useEffect(() => {
     if (document.activeElement !== inputRef.current) setText(q)
   }, [q])

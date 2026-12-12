@@ -13,7 +13,7 @@ test('switching from another book through the player never rewrites annotations 
   await headerPlay(page).click()
   await expectPlaying(page, 0)
   await bar(page).getByRole('button', { name: 'Pause', exact: true }).click()
-  await page.getByRole('link', { name: 'Books', exact: true }).click()
+  await page.getByRole('link', { name: 'Browse books', exact: true }).click()
   await page.locator('a[href="/read/dracula/"]').first().click()
   await expect(page.locator('article h2')).toHaveText('Other 1')
   await openChapter(page, 5, { chapters: Array.from({ length: 6 }, (_, i) => ({ title: `Other ${i + 1}`, content: '' })) })
@@ -42,7 +42,7 @@ test('a late book response cannot replace a newly opened book or corrupt progres
   await expectPlaying(page, 0)
   await bar(page).getByRole('button', { name: 'Pause', exact: true }).click()
   const progress = await page.evaluate(slug => JSON.parse(localStorage.getItem('bp-reading-progress')!)[slug], SLUG)
-  await page.getByRole('link', { name: 'Books', exact: true }).click()
+  await page.getByRole('link', { name: 'Browse books', exact: true }).click()
   let release!: () => void
   const held = new Promise<void>(resolve => { release = resolve })
   let requested!: () => void

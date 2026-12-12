@@ -146,7 +146,7 @@ export function CatalogPage() {
               value={genre}
               onChange={e => setGenre(e.target.value)}
               aria-label={t('catalog.genre')}
-              className="flex-1 w-0 min-w-28 md:w-auto md:flex-none bg-surface border border-border rounded-lg px-3 py-2 min-h-10 text-text text-base md:text-sm"
+              className="flex-1 w-0 min-w-28 md:w-auto md:flex-none bg-surface border border-border rounded-lg px-2 md:px-3 py-2 min-h-10 text-text text-base md:text-sm"
             >
               <option value="">{t('catalog.allGenres')}</option>
               {GENRES.map(g => <option key={g} value={g}>{LOCALE.genre(g)}</option>)}
@@ -155,7 +155,7 @@ export function CatalogPage() {
               value={sort}
               onChange={e => setSort(e.target.value as 'title' | 'author' | 'year')}
               aria-label={t('catalog.sort')}
-              className="flex-1 w-0 min-w-28 md:w-auto md:flex-none bg-surface border border-border rounded-lg px-3 py-2 min-h-10 text-text text-base md:text-sm"
+              className="flex-1 w-0 min-w-28 md:w-auto md:flex-none bg-surface border border-border rounded-lg px-2 md:px-3 py-2 min-h-10 text-text text-base md:text-sm"
             >
               <option value="title">{t('catalog.byTitle')}</option>
               <option value="author">{t('catalog.byAuthor')}</option>

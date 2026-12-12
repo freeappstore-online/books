@@ -3,7 +3,6 @@ import { Link, useLocation } from 'react-router-dom'
 import { CatalogSearch } from './CatalogSearch'
 import { HeartIcon } from './FavoriteButton'
 import { useOnline } from '../hooks/offlineBooks'
-import { EDITION } from '../data/edition'
 import { t } from '../locales'
 
 interface Props {
@@ -41,25 +40,28 @@ export function NavBar({ title, subtitle, actions }: Props) {
 
   return (
     <header className="relative border-b border-border px-4 md:px-6 py-2.5 md:py-3">
-      {/* Phones: the logo and search, then the labelled navigation on a row of its own. In the reader, up to lg:
-          logo, title and icons, then the actions on a row of their own */}
+      {/* Phones: the home button and search, then the labelled navigation on a row of its own. In the reader, up to lg:
+          home, title and icons, then the actions on a row of their own */}
       <div className={`flex flex-wrap items-center gap-x-3 gap-y-2 ${compact ? 'lg:flex-nowrap' : ''}`}>
-        {/* Only a title may shrink (it truncates): without one the logo would slide under the Offline badge */}
+        {/* Only a title may shrink (it truncates): without one the home button would slide under the Offline badge */}
         <div className={`flex items-center gap-3 md:gap-5 ${compact ? 'flex-1 min-w-0' : 'shrink-0'}`}>
-          {/* Logo: always visible, always links home */}
-          <Link to="/" aria-current={pathname === '/' ? 'page' : undefined} className="min-h-10 inline-flex items-center text-lg md:text-xl font-display hover:text-accent transition shrink-0">
-            {EDITION.name}
+          {/* Always visible: the way back to the catalogue */}
+          <Link
+            to="/"
+            aria-current={pathname === '/' ? 'page' : undefined}
+            aria-label={t('app.browseBooks')}
+            title={t('app.browseBooks')}
+            className={`min-h-10 min-w-10 inline-flex items-center justify-center rounded-lg transition shrink-0 ${pathname === '/' ? 'bg-accent-soft text-accent' : 'hover:bg-surface-hover'}`}
+          >
+            <Icon><path d="M4 11 12 4l8 7M6 9.5V20h4.5v-5.5h3V20H18V9.5" /></Icon>
           </Link>
           {/* The navigation marks the current page; only a book's title needs showing */}
           {title && !compact && <h1 className="sr-only">{title}</h1>}
           {title && compact && (
-            <>
-              <span className="text-text-dim hidden md:inline">/</span>
-              <div className="min-w-0">
-                <h1 className="text-sm md:text-base font-medium truncate">{title}</h1>
-                {subtitle && <div className="text-xs text-text-dim truncate">{subtitle}</div>}
-              </div>
-            </>
+            <div className="min-w-0">
+              <h1 className="text-sm md:text-base font-medium truncate">{title}</h1>
+              {subtitle && <div className="text-xs text-text-dim truncate">{subtitle}</div>}
+            </div>
           )}
         </div>
 
@@ -88,7 +90,7 @@ export function NavBar({ title, subtitle, actions }: Props) {
                 className={`items-center justify-center rounded-lg font-semibold transition ${
                   current ? 'bg-accent-soft text-accent' : 'text-text hover:bg-surface-hover'
                 } ${compact
-                  // Phones: the title needs the room, and the logo leads back to the whole navigation
+                  // Phones: the title needs the room, and the home button leads back to the whole navigation
                   ? `min-h-10 min-w-10 ${to === '/recent' ? 'hidden sm:flex' : 'flex'}`
                   : 'flex flex-col md:flex-row gap-0.5 md:gap-2 min-h-12 md:min-h-10 px-1 md:px-3 text-xs md:text-sm whitespace-nowrap'}`}
               >
