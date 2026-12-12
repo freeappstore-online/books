@@ -1,0 +1,28 @@
+title = "The Peterkin Papers"
+author = "Lucretia P. Hale"
+year = 1880
+genre = "Fiction"
+categories = ["children", "short-stories", "humor"]
+tags = ["classic", "children", "humor", "family", "american", "short-stories"]
+language = "en"
+author_bio = "American writer from Boston who made the Peterkins famous in children's magazines."
+description = "The Peterkins are a lovable family with no common sense at all. Whenever they are in a muddle, only the lady from Philadelphia can think of the simple answer."
+excerpt = "This was Mrs. Peterkin. It was a mistake. She had poured out a delicious cup of coffee..."
+
+[look]
+gradient = "from-amber-800 to-red-950"
+accent = "#FB923C"
+
+[cover]
+commons = "The Peterkin papers (IA peterkinpapers00hale 1).pdf"
+page = 1
+
+[source]
+gutenberg = 3028
+heads_only = true
+nosub = true
+heads = '(?:THE |ABOUT |SOLOMON |MRS\. |WHY |MODERN |AGAMEMNON)[A-Z’ .“”-]+\.'
+start = 'THE LADY WHO PUT SALT IN HER COFFEE\.'
+
+[source.titles]
+"Home. at" = "Home: At"

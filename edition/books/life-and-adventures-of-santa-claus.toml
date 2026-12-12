@@ -1,0 +1,25 @@
+title = "The Life and Adventures of Santa Claus"
+author = "L. Frank Baum"
+year = 1902
+genre = "Fiction"
+categories = ["children", "fantasy"]
+tags = ["classic", "children", "christmas", "fantasy", "american"]
+language = "en"
+author_bio = "American author best known for creating the magical Land of Oz."
+description = "How a baby found in a magic forest grew up to be Santa Claus: the first toy, the first stocking, the first reindeer ride and the first Christmas tree."
+excerpt = "Have you heard of the great Forest of Burzee?..."
+
+[look]
+gradient = "from-green-900 to-red-950"
+accent = "#34D399"
+
+[cover]
+commons = "The Life and Adventures of Santa Claus-Baum (1902) 0001.png"
+
+[source]
+gutenberg = 520
+heads_only = true
+heads = '\d+\.\s+(?P<rest>.*)'
+start = '1\.  Burzee'
+start_n = 1
+strip = "MANHOOD|OLD AGE"

@@ -1,0 +1,34 @@
+title = "The House at Pooh Corner"
+author = "A. A. Milne"
+year = 1928
+genre = "Fiction"
+categories = ["children", "short-stories", "humor"]
+tags = ["classic", "children", "animals", "toys", "humor", "british"]
+language = "en"
+author_bio = "English author best known for Winnie-the-Pooh. Also wrote plays and detective fiction."
+description = "More stories from the Hundred Acre Wood. Tigger arrives, Eeyore gets a house, Poohsticks is invented, and Christopher Robin has to say good-bye."
+excerpt = "One day when Pooh Bear had nothing else to do..."
+
+[look]
+gradient = "from-orange-800 to-amber-950"
+accent = "#FDBA74"
+
+[source]
+gutenberg = 73011
+heads_only = true
+heads = ["Contradiction", "(?P<kind>IN WHICH .*)(?P<rest>)"]
+start = "_Contradiction_"
+end = "BOOKS FOR BOYS AND GIRLS"
+strip = 'CHAPTER [IVX]+|THE HOUSE AT POOH CORNER'
+
+[source.titles]
+"(?i)^In Which A House Is.*" = "Chapter 1: In Which A House Is Built at Pooh Corner for Eeyore"
+"(?i)^In Which Tigger Comes to.*" = "Chapter 2: In Which Tigger Comes to the Forest and Has Breakfast"
+"(?i)^In Which A Search Is.*" = "Chapter 3: In Which A Search Is Organized, and Piglet Nearly Meets the Heffalump Again"
+"(?i)^In Which It Is Shown.*" = "Chapter 4: In Which It Is Shown That Tiggers Don't Climb Trees"
+"(?i)^In Which Rabbit Has a.*" = "Chapter 5: In Which Rabbit Has a Busy Day, and We Learn What Christopher Robin Does in the Mornings"
+"(?i)^In Which Pooh Invents a.*" = "Chapter 6: In Which Pooh Invents a New Game and Eeyore Joins In"
+"(?i)^In Which Tigger [il]s.*" = "Chapter 7: In Which Tigger Is Unbounced"
+"(?i)^In Which Piglet Does a.*" = "Chapter 8: In Which Piglet Does a Very Grand Thing"
+"(?i)^In Which Eeyore Finds the.*" = "Chapter 9: In Which Eeyore Finds the Wolery and Owl Moves Into It"
+"(?i)^In Which Christopher Robin and.*" = "Chapter 10: In Which Christopher Robin and Pooh Come to an Enchanted Place, and We Leave Them There"

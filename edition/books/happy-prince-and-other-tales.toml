@@ -1,0 +1,22 @@
+title = "The Happy Prince and Other Tales"
+author = "Oscar Wilde"
+year = 1888
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "fairy-tales", "irish", "short-stories"]
+language = "en"
+author_bio = "Irish poet and playwright, renowned for his wit and flamboyant style."
+description = "Five fairy tales Wilde wrote to be read to children: a golden statue who gives himself away, a giant who shuts out the spring, a nightingale, a faithful friend and one very conceited firework."
+excerpt = "High above the city, on a tall column, stood the statue of the Happy Prince..."
+
+[look]
+gradient = "from-cyan-900 to-sky-950"
+accent = "#FDE047"
+
+[source]
+gutenberg = 902
+heads_only = true
+heads = '(The Happy Prince|The Nightingale and the Rose|The Selfish Giant|The Devoted Friend|The Remarkable Rocket)\.'
+start = 'The Happy Prince\.'
+end = "Printed by BALLANTYNE.*"
+strip = '\[Picture: [^\]]*\]'

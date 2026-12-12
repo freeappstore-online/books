@@ -1,0 +1,32 @@
+title = "The King of the Golden River"
+author = "John Ruskin"
+year = 1851
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "fairy tale", "british", "mountains", "short story"]
+language = "en"
+author_bio = "English art critic and essayist. This fairy tale, written for a twelve-year-old girl, is his only one."
+description = "Two cruel brothers turn away a strange wet visitor and lose their fertile valley. Only kind little Gluck can win it back from the dwarf king of the river."
+excerpt = "In a secluded and mountainous part of Stiria there was in old time a valley of the most surprising and luxuriant fertility..."
+
+[look]
+gradient = "from-yellow-900 to-lime-950"
+accent = "#FACC15"
+
+[cover]
+commons = "King of the Golden River - Title page.jpg"
+
+[source]
+gutenberg = 701
+heads_only = true
+heads = "(?P<kind>(?:HOW|OF THE) [A-Z .,;-]+)(?P<rest>)"
+start = "THE KING OF THE GOLDEN RIVER"
+end = "End of Project Gutenberg's.*"
+strip = "CHAPTER [IV]+"
+
+[source.titles]
+"^How the Agricultural.*" = "Chapter 1: How the Agricultural System of the Black Brothers Was Interfered With by Southwest Wind, Esquire"
+"^Of the Proceedings.*" = "Chapter 2: Of the Proceedings of the Three Brothers After the Visit of Southwest Wind, Esquire; and How Little Gluck Had an Interview with the King of the Golden River"
+"^How Mr. Hans.*" = "Chapter 3: How Mr. Hans Set Off on an Expedition to the Golden River, and How He Prospered Therein"
+"^How Mr. Schwartz.*" = "Chapter 4: How Mr. Schwartz Set Off on an Expedition to the Golden River, and How He Prospered Therein"
+"^How Little Gluck.*" = "Chapter 5: How Little Gluck Set Off on an Expedition to the Golden River, and How He Prospered Therein, with Other Matters of Interest"

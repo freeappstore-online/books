@@ -442,6 +442,8 @@ def split_book(body: str, opts: dict, lang, book_title: str = "") -> list[dict]:
     while first > 0 and sections[first - 1][0] < sections[first][0] \
             and all(x.count("\n") < 3 for x in sections[first - 1][2]) and not has_text(sections[first - 1][2]):
         first -= 1
+    if opts.get("verse") and opts.get("toc") and opts.get("start"):
+        first = 0  # poems named in the contents list, from a given line on: short ones count too
     sections = sections[first:]
     drop = opts.get("drop", lang.EDITORIAL)
     kept, dropping = [], False

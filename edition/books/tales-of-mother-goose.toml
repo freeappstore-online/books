@@ -1,0 +1,22 @@
+title = "The Tales of Mother Goose"
+author = "Charles Perrault"
+year = 1697
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "fairy-tales", "french", "short-stories"]
+language = "en"
+author_bio = "French author and member of the French Academy who turned old folk tales into the literary fairy tale."
+description = "The first printed home of the famous French fairy tales: Cinderella, Sleeping Beauty, Puss in Boots, Little Thumb, Blue Beard and Little Red Riding-Hood."
+excerpt = "Once upon a time there was a gentleman who married, for his second wife, the proudest and most haughty woman that ever was seen..."
+
+[look]
+gradient = "from-violet-800 to-purple-950"
+accent = "#C4B5FD"
+
+[source]
+gutenberg = 17208
+heads_only = true
+heads = '(?:CINDERELLA, OR THE|THE SLEEPING|LITTLE THUMB|THE MASTER CAT|RIQUET WITH|BLUE BEARD|THE FAIRY|LITTLE RED).*\.'
+start = 'CINDERELLA, OR THE LITTLE GLASS SLIPPER\.'
+end = 'NOTE\.'
+strip = 'k\[=a\]\.\]'

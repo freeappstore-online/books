@@ -1,0 +1,128 @@
+title = "The Tale of Peter Rabbit and Other Tales"
+author = "Beatrix Potter"
+year = 1902
+genre = "Fiction"
+categories = ["children", "short-stories"]
+tags = ["classic", "children", "animals", "british", "short-stories"]
+language = "en"
+author_bio = "English writer, illustrator and farmer whose little animal books have been nursery favourites for over a century."
+description = "Nineteen of Beatrix Potter's little books in one: Peter Rabbit, Benjamin Bunny, Squirrel Nutkin, Jemima Puddle-Duck, Mrs. Tiggy-Winkle, Tom Kitten, Mr. Jeremy Fisher and their neighbours."
+excerpt = "Once upon a time there were four little Rabbits, and their names were-- Flopsy, Mopsy, Cotton-tail, and Peter..."
+
+[look]
+gradient = "from-teal-800 to-cyan-950"
+accent = "#67E8F9"
+
+[source]
+heads_only = true
+end_n = 0
+
+[[source.volumes]]
+gutenberg = 14838
+first = "The Tale of Peter Rabbit"
+start = "Once upon a time there were four little Rabbits.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 14868
+first = "The Tailor of Gloucester"
+start = "In the time of swords and periwigs.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 14872
+first = "The Tale of Squirrel Nutkin"
+start = "This is a Tale about a tail.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 14407
+first = "The Tale of Benjamin Bunny"
+start = "One morning a little rabbit sat on a bank.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 45264
+first = "The Tale of Two Bad Mice"
+start = "ONCE upon a time there was a very beautiful.*"
+end = 'THE END\.'
+
+[[source.volumes]]
+gutenberg = 15137
+first = "The Tale of Mrs. Tiggy-Winkle"
+start = "Once upon a time there was a little girl called.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 15234
+first = "The Tale of the Pie and the Patty-Pan"
+start = "Once upon a time there was a Pussy-cat.*"
+
+[[source.volumes]]
+gutenberg = 15077
+first = "The Tale of Mr. Jeremy Fisher"
+start = "Once upon a time there was a frog.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 45265
+first = "The Story of a Fierce Bad Rabbit"
+start = "THIS is a fierce bad Rabbit.*"
+end = "PRINTED FOR THE PUBLISHERS.*"
+
+[[source.volumes]]
+gutenberg = 14848
+first = "The Story of Miss Moppet"
+start = "This is a Pussy called Miss Moppet.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 14837
+first = "The Tale of Tom Kitten"
+start = "Once upon a time there were three little kittens.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 14814
+first = "The Tale of Jemima Puddle-Duck"
+start = "What a funny sight it is.*"
+
+[[source.volumes]]
+gutenberg = 15575
+first = "The Tale of Samuel Whiskers"
+start = "Once upon a time there was an old cat.*"
+
+[[source.volumes]]
+gutenberg = 14220
+first = "The Tale of the Flopsy Bunnies"
+start = "It is said that the effect of eating.*"
+end = "THE TALE OF THE FLOPSY BUNNIES"
+
+[[source.volumes]]
+gutenberg = 14877
+first = "The Tale of Ginger and Pickles"
+start = "Once upon a time there was a village shop.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 17089
+first = "The Tale of Mrs. Tittlemouse"
+start = "Once upon a time there was a wood-mouse.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 14797
+first = "The Tale of Timmy Tiptoes"
+start = "Once upon a time there was a little fat.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 19805
+first = "The Tale of Mr. Tod"
+start = "I have made many books about.*"
+end = "THE END|End of Project Gutenberg.*"
+
+[[source.volumes]]
+gutenberg = 15284
+first = "The Tale of Johnny Town-Mouse"
+start = "Johnny Town-mouse was born.*"

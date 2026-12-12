@@ -1,0 +1,21 @@
+title = "The Little Red Hen"
+author = "Florence White Williams"
+year = 1918
+genre = "Fiction"
+categories = ["children", "short-stories"]
+tags = ["classic", "children", "animals", "fables", "american", "short story"]
+language = "en"
+author_bio = "American illustrator who retold and drew this old folk tale for a picture book."
+description = "Who will plant the wheat, cut it, thresh it and bake the bread? Not I, say the Pig, the Cat and the Rat. A very short folk tale for the youngest listeners."
+excerpt = "A Little Red Hen lived in a barnyard. She spent almost all of her time walking about the barnyard in her picketty-pecketty fashion..."
+
+[look]
+gradient = "from-red-900 to-rose-950"
+accent = "#EF4444"
+
+[source]
+gutenberg = 18735
+heads_only = true
+first = "The Little Red Hen"
+start = "A Little Red Hen lived.*"
+end = "Uniform With This Volume:"

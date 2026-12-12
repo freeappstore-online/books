@@ -1,0 +1,22 @@
+title = "Old Mother West Wind"
+author = "Thornton W. Burgess"
+year = 1910
+genre = "Fiction"
+categories = ["children", "short-stories"]
+tags = ["classic", "children", "animals", "nature", "american", "short-stories"]
+language = "en"
+author_bio = "American naturalist who wrote more than 170 books of animal stories for children."
+description = "Sixteen bedtime stories from the Green Meadows, where Peter Rabbit, Reddy Fox, Jimmy Skunk, Grandfather Frog and the Merry Little Breezes play and make mischief."
+excerpt = "Old Mother West Wind came down from the Purple Hills in the golden light of the early morning..."
+
+[look]
+gradient = "from-lime-900 to-emerald-950"
+accent = "#BEF264"
+
+[cover]
+commons = "Old Mother West Wind, (IA oldmotherwestwin00burg 1).pdf"
+page = 9
+
+[source]
+gutenberg = 2557
+end = "End of Project Gutenberg's.*"

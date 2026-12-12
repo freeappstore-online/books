@@ -32,6 +32,12 @@ SHORT_OK = {
     "the-enchiridion": "Albert Salomon's introduction, the bibliography and the footnotes are left out",
     "waverley": "Scott's prefaces and introduction, Lang's editor's introduction, the notes and the glossaries are left out",
     "life-on-the-mississippi": "Twain's four appendices of extracts from other writers are left out",
+    "celtic-fairy-tales": "Jacobs' preface and his notes and references are left out",
+    "english-fairy-tales": "Jacobs' preface and his notes and references are left out",
+    "childs-garden-of-verses": "the contents, the list of drawings and the publisher's advertisement are left out",
+    "jumblies-and-other-nonsense-verses": "the publishers' introduction, the list of drawings and the footnotes are left out",
+    "king-of-the-golden-river": "the publisher's preface is left out",
+    "night-before-christmas": "the publisher's introduction about the poem is left out",
 }
 LEFTOVER = [
     ("gutenberg", r"Project Gutenberg|gutenberg\.(?:org|net)|\bPG\b"),

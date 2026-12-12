@@ -1,0 +1,29 @@
+title = "Celtic Fairy Tales"
+author = "Joseph Jacobs"
+year = 1892
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "fairy-tales", "folklore", "irish", "scottish"]
+language = "en"
+author_bio = "Australian-born folklorist who gathered the fairy tales of the British Isles and retold them for children."
+description = "Giants, enchanted birds, sea-maidens and quick-witted lads from Ireland, Scotland, Wales and Cornwall, in twenty-six tales chosen and retold for children."
+excerpt = "Connla of the Fiery Hair was son of Conn of the Hundred Fights..."
+
+[look]
+gradient = "from-emerald-800 to-green-950"
+accent = "#4ADE80"
+
+[cover]
+commons = "Celtic Fairy Tales.djvu"
+page = 9
+
+[source]
+gutenberg = 7885
+heads_only = true
+heads = "[A-Z][A-Z', -]+"
+start = "CONNLA AND THE FAIRY MAIDEN"
+end = "MAN OR WOMAN BOY OR GIRL.*"
+
+[source.titles]
+"O'neary" = "O'Neary"
+"O'toole" = "O'Toole"

@@ -1,0 +1,28 @@
+title = "The Bee-Man of Orn and Other Fanciful Tales"
+author = "Frank R. Stockton"
+year = 1887
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy", "humor"]
+tags = ["classic", "children", "fairy-tales", "humor", "american", "short-stories"]
+language = "en"
+author_bio = "American humorist whose playful, kind-hearted fairy tales broke away from the preachy children's books of his day."
+description = "Nine witty fairy tales. An old beekeeper goes looking for what he used to be, and a lonely griffin comes to town to see his own statue."
+excerpt = "In the ancient country of Orn, there lived an old man who was called the Bee-man, because his whole time was spent in the company of bees..."
+
+[look]
+gradient = "from-yellow-900 to-stone-950"
+accent = "#EAB308"
+
+[cover]
+commons = "The bee-man of Orn, and other fanciful tales.djvu"
+page = 7
+
+[source]
+gutenberg = 12067
+heads_only = true
+heads = ['(?:THE (?:BEE-MAN|GRIFFIN|QUEEN|BATTLE|BANISHED|PHILOPENA)|OLD PIPES|PRINCE HASSAK).*\.', 'CHRISTMAS BEFORE LAST;']
+start = 'THE BEE-MAN OF ORN\.'
+end = "SCRIBNER'S BOOKS FOR THE YOUNG\\."
+
+[source.titles]
+'Last;: Or, the' = "Last; or, The"

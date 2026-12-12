@@ -1,0 +1,27 @@
+title = "When We Were Very Young"
+author = "A. A. Milne"
+year = 1924
+genre = "Poetry"
+categories = ["children", "plays-poetry", "humor"]
+tags = ["classic", "children", "poetry", "humor", "british"]
+language = "en"
+author_bio = "English author best known for Winnie-the-Pooh. Also wrote plays and detective fiction."
+description = "Milne's first book of poems for children, with Buckingham Palace, Halfway Down, The King's Breakfast, Disobedience and the Teddy Bear who became Winnie-the-Pooh."
+excerpt = "Down by the corner of the street, Where the three roads meet..."
+
+[look]
+gradient = "from-rose-800 to-fuchsia-950"
+accent = "#FB7185"
+
+[source]
+gutenberg = 70271
+toc = true
+heads_only = true
+verse = true
+heads = "JUST BEFORE WE BEGIN"
+start = "JUST BEFORE WE BEGIN"
+end = "Transcriber’s Note"
+strip = '\[\d: [^\]]*\]|WHEN WE WERE|VERY YOUNG'
+
+[source.titles]
+"Between-The" = "Between-the"

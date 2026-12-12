@@ -1,0 +1,25 @@
+title = "A Wonder Book for Girls and Boys"
+author = "Nathaniel Hawthorne"
+year = 1851
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "mythology", "greek", "american", "short-stories"]
+language = "en"
+author_bio = "American novelist and short story writer, a central figure of American Romanticism."
+description = "A student called Eustace Bright tells the children of Tanglewood six Greek myths in his own way: Medusa, King Midas, Pandora's box, the golden apples, Baucis and Philemon, and Pegasus."
+excerpt = "Beneath the porch of the country-seat called Tanglewood, one fine autumnal morning, was assembled a merry party of little folks, with a tall youth in the midst of them..."
+
+[look]
+gradient = "from-sky-800 to-indigo-950"
+accent = "#38BDF8"
+
+[source]
+gutenberg = 32242
+heads_only = true
+heads = "TANGLEWOOD [A-Z -]+|SHADOW BROOK.*|THE HILL-SIDE|BALD SUMMIT|THE (?:GORGON'S HEAD|GOLDEN TOUCH|PARADISE OF CHILDREN|THREE GOLDEN APPLES|MIRACULOUS PITCHER|CHIMAERA)"
+start = "THE GORGON'S HEAD"
+
+[source.titles]
+"Shadow Brook After" = "Shadow Brook: After"
+"^The Paradise of Children: .*" = "Tanglewood Play-Room: Introductory to the Paradise of Children"
+"the 3 Golden" = "the Three Golden"

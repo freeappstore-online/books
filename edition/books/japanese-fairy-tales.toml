@@ -1,0 +1,22 @@
+title = "Japanese Fairy Tales"
+author = "Yei Theodora Ozaki"
+year = 1903
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "fairy-tales", "folklore", "japanese"]
+language = "en"
+author_bio = "Anglo-Japanese writer who retold the old stories of Japan for English-speaking children."
+description = "Twenty-two tales of old Japan: Momotaro the Peach Boy, Urashima Taro and the Sea King's palace, the Tongue-Cut Sparrow and the princess who came from the moon."
+excerpt = "Long, long ago there lived, in Japan a brave warrior known to all as Tawara Toda, or “My Lord Bag of Rice”..."
+
+[look]
+gradient = "from-rose-800 to-red-950"
+accent = "#FDA4AF"
+
+[source]
+gutenberg = 4018
+heads_only = true
+heads = "(?:MY LORD|THE|MOMOTARO,|HOW AN) [A-Z “”,-]+[.]?"
+start = "MY LORD BAG OF RICE"
+start_n = 1
+end = 'THE END\.'

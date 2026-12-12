@@ -1,0 +1,21 @@
+title = "East of the Sun and West of the Moon"
+author = "Peter Christen Asbjørnsen and Jørgen Moe"
+year = 1841
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "fairy-tales", "folklore", "norwegian"]
+language = "en"
+author_bio = "Norwegian friends who travelled the country collecting the folk tales its people told."
+description = "Fifteen tales from the North, with trolls, talking bears, princesses on glass hills and the Three Billy-Goats Gruff."
+excerpt = "Once on a time there was a poor husbandman who had so many children that he hadn't much of either food or clothing to give them..."
+
+[look]
+gradient = "from-blue-900 to-slate-950"
+accent = "#60A5FA"
+
+[source]
+gutenberg = 30973
+toc = true
+heads_only = true
+start = "EAST OF THE SUN AND WEST OF THE MOON"
+end = "Transcriber's Notes:"

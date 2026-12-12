@@ -1,0 +1,27 @@
+title = "The Jumblies and Other Nonsense Verses"
+author = "Edward Lear"
+year = 1871
+genre = "Poetry"
+categories = ["children", "plays-poetry", "humor"]
+tags = ["classic", "children", "poetry", "nonsense", "humor", "british"]
+language = "en"
+author_bio = "English artist and poet, the master of nonsense verse."
+description = "Ten of Lear's best nonsense songs: the Jumblies who went to sea in a sieve, the Owl and the Pussy-cat, the Dong with a Luminous Nose and the Duck who rode on a Kangaroo."
+excerpt = "They went to sea in a Sieve, they did, In a Sieve they went to sea..."
+
+[look]
+gradient = "from-cyan-800 to-blue-950"
+accent = "#22D3EE"
+
+[source]
+gutenberg = 34906
+heads_only = true
+heads = '(?:THE (?:JUMBLIES|OWL|BROOM|DUCK|CUMMERBUND|DONG|NEW|COURTSHIP)|CALICO|INCIDENTS).*\.'
+verse = true
+start = 'THE JUMBLIES\.'
+start_n = 1
+end = "Footnotes:"
+strip = 'AN INDIAN POEM\.|NOTE\.--First published.*|\[Music: .*\]'
+
+[source.titles]
+'\.: I$' = ""

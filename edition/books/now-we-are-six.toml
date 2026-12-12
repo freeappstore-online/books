@@ -1,0 +1,29 @@
+title = "Now We Are Six"
+author = "A. A. Milne"
+year = 1927
+genre = "Poetry"
+categories = ["children", "plays-poetry", "humor"]
+tags = ["classic", "children", "poetry", "humor", "british"]
+language = "en"
+author_bio = "English author best known for Winnie-the-Pooh. Also wrote plays and detective fiction."
+description = "Thirty-five poems about growing up, knights, kings and an imaginary friend called Binker, several of them shared with Winnie-the-Pooh."
+excerpt = "I have a house where I go When there's too many people..."
+
+[look]
+gradient = "from-indigo-800 to-purple-950"
+accent = "#A5B4FC"
+
+[source]
+gutenberg = 70516
+toc = true
+heads_only = true
+verse = true
+heads = ["INTRODUCTION", "KING HILARY AND THE BEGGERMAN"]
+keep = "THE END"
+start = "INTRODUCTION"
+end = "NEW UNIFORM EDITION"
+strip = "NOW WE ARE SIX"
+
+[source.titles]
+"Beggerman" = "Beggarman"
+"Knight-In-" = "Knight-in-"

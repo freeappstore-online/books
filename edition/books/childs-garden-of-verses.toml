@@ -1,0 +1,26 @@
+title = "A Child's Garden of Verses"
+author = "Robert Louis Stevenson"
+year = 1885
+genre = "Poetry"
+categories = ["children", "plays-poetry"]
+tags = ["classic", "children", "poetry", "scottish", "imagination"]
+language = "en"
+author_bio = "Scottish novelist and travel writer, master of adventure fiction."
+description = "Poems about a child's day: going to bed in summer, sailing a ship on the stairs, the lamplighter, the swing, the shadow that goes in and out with me."
+excerpt = "In winter I get up at night And dress by yellow candle-light..."
+
+[look]
+gradient = "from-green-800 to-lime-950"
+accent = "#A3E635"
+
+[source]
+gutenberg = 25609
+toc = true
+heads_only = true
+verse = true
+start = "TO ALISON CUNNINGHAM"
+end = "THE SCRIBNER ILLUSTRATED CLASSICS"
+cut = [["THE ORIGINAL", "BED IN SUMMER"]]
+
+[source.titles]
+'^\d\. ' = ""

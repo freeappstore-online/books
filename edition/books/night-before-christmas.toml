@@ -1,0 +1,21 @@
+title = "'Twas the Night Before Christmas"
+author = "Clement Clarke Moore"
+year = 1823
+genre = "Poetry"
+categories = ["children", "plays-poetry"]
+tags = ["classic", "children", "christmas", "poetry", "american"]
+language = "en"
+author_bio = "American professor of Bible and classical literature, remembered for this one poem, first printed without his name."
+description = "The poem that gave Santa Claus his sleigh, his eight named reindeer and his trip down the chimney. Best read aloud on Christmas Eve."
+excerpt = "'Twas the night before Christmas, when all through the house Not a creature was stirring, not even a mouse..."
+
+[look]
+gradient = "from-red-800 to-green-950"
+accent = "#F87171"
+
+[source]
+gutenberg = 17135
+heads_only = true
+verse = true
+first = "A Visit from St. Nicholas"
+start = "’Twas the night before Christmas, when all through the house"

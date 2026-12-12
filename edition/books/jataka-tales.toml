@@ -1,0 +1,22 @@
+title = "Jataka Tales"
+author = "Ellen C. Babbitt"
+year = 1912
+genre = "Fiction"
+categories = ["children", "short-stories"]
+tags = ["classic", "children", "animals", "fables", "folklore", "india"]
+language = "en"
+author_bio = "American writer who retold the Buddhist Jataka stories for young children."
+description = "Eighteen very short animal fables from ancient India: a clever monkey outwits a crocodile, a turtle can't stop talking, and a foolish rabbit thinks the earth is breaking up."
+excerpt = "A monkey lived in a great tree on a river bank..."
+
+[look]
+gradient = "from-orange-800 to-yellow-950"
+accent = "#F97316"
+
+[source]
+gutenberg = 62514
+heads_only = true
+start = "THE MONKEY AND THE CROCODILE"
+heads = "(?:THE|HOW|WHY|GRANNY'S) [A-Z ,'-]+"
+strip = "PART I+"
+end = "THE END"

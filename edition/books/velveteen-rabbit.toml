@@ -1,0 +1,24 @@
+title = "The Velveteen Rabbit"
+author = "Margery Williams"
+year = 1922
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "toys", "animals", "british", "short story"]
+language = "en"
+author_bio = "English-American writer of children's books, best remembered for her first, The Velveteen Rabbit."
+description = "A stuffed rabbit in a nursery learns from the wise old Skin Horse how toys become Real when a child has loved them for a long, long time."
+excerpt = "There was once a velveteen rabbit, and in the beginning he was really splendid..."
+
+[look]
+gradient = "from-amber-900 to-yellow-950"
+accent = "#FCD34D"
+
+[cover]
+commons = "The Velveteen Rabbit Cover.jpg"
+
+[source]
+gutenberg = 11757
+heads_only = true
+first = "The Velveteen Rabbit"
+start = "HERE was once.*"
+strip = "Christmas Morning|The Skin Horse Tells His Story|Spring Time|Summer Days|Anxious Times|The Fairy Flower|At Last! At Last!"

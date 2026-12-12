@@ -1,0 +1,24 @@
+title = "The Light Princess"
+author = "George MacDonald"
+year = 1864
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy", "humor"]
+tags = ["classic", "children", "fairy tale", "fantasy", "humor", "scottish"]
+language = "en"
+author_bio = "Scottish minister and novelist whose fantasies inspired C. S. Lewis and many others."
+description = "Cursed at her christening by a forgotten aunt, a princess has no gravity: she floats, and she can't be serious about anything, until a prince finds her swimming in the lake."
+excerpt = "Once upon a time, so long ago that I have quite forgotten the date, there lived a king and queen who had no children..."
+
+[look]
+gradient = "from-fuchsia-800 to-pink-950"
+accent = "#F0ABFC"
+
+[cover]
+commons = "The christening by Arthur Hughes.jpg"
+
+[source]
+gutenberg = 697
+heads_only = true
+heads = '(?P<num>\d+)\.\s+(?P<rest>.*)'
+start = '1\.\s+What! No Children\?'
+start_n = 1

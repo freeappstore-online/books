@@ -1,0 +1,20 @@
+title = "Hans Andersen's Fairy Tales"
+author = "Hans Christian Andersen"
+year = 1835
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "fairy-tales", "danish", "short-stories"]
+language = "en"
+author_bio = "Danish writer whose fairy tales, at once funny and sad, are read to children all over the world."
+description = "Twenty of Andersen's best-loved tales in an edition made for children, among them The Ugly Duckling, Thumbelina, The Steadfast Tin Soldier, The Little Match Girl and The Snow Queen."
+excerpt = "Far away in the forest, where the warm sun and the fresh air made a sweet resting place, grew a pretty little fir tree..."
+
+[look]
+gradient = "from-sky-900 to-cyan-950"
+accent = "#7DD3FC"
+
+[source]
+gutenberg = 32571
+toc = true
+heads_only = true
+end = "NOTES"

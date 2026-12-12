@@ -1,0 +1,20 @@
+title = "Raggedy Andy Stories"
+author = "Johnny Gruelle"
+year = 1920
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "toys", "american", "short-stories"]
+language = "en"
+author_bio = "American artist and writer who created the rag dolls Raggedy Ann and Raggedy Andy for his daughter."
+description = "When the people are asleep the nursery dolls wake up. Raggedy Ann's brother Raggedy Andy joins them for pillow fights, taffy pulls and kind deeds."
+excerpt = "One day Daddy took Raggedy Ann down to his office..."
+
+[look]
+gradient = "from-blue-800 to-indigo-950"
+accent = "#93C5FD"
+
+[source]
+gutenberg = 17371
+toc = true
+heads_only = true
+end = "Transcriber's Notes:"

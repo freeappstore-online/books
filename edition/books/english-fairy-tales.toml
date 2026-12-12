@@ -1,0 +1,37 @@
+title = "English Fairy Tales"
+author = "Joseph Jacobs"
+year = 1890
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy"]
+tags = ["classic", "children", "fairy-tales", "folklore", "british"]
+language = "en"
+author_bio = "Australian-born folklorist who gathered the fairy tales of the British Isles and retold them for children."
+description = "Jack and the Beanstalk, The Three Little Pigs, The Three Bears, Henny-Penny, Tom Thumb, Dick Whittington and many more: the old nursery tales of England, told to be read aloud."
+excerpt = "Once upon a time there was a woman, and she baked five pies..."
+
+[look]
+gradient = "from-green-900 to-teal-950"
+accent = "#86EFAC"
+
+[cover]
+commons = "English Fairy Tales.djvu"
+page = 1
+
+[source]
+heads_only = true
+heads = "MR\\. [A-Z]+|(?!BE BOLD|JACK THE GIANT-KILLER)[A-Z][A-Z', -]+"
+
+[source.titles]
+"Cap O'" = "Cap o'"
+
+[[source.volumes]]
+gutenberg = 7439
+start = "TOM TIT TOT"
+end = "JACK THE GIANT-KILLER"
+end_n = 0
+
+[[source.volumes]]
+gutenberg = 7439
+first = "Jack the Giant-Killer"
+start = "JACK THE GIANT-KILLER"
+end = "OYEZ-OYEZ-OYEZ"

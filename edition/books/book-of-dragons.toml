@@ -1,0 +1,28 @@
+title = "The Book of Dragons"
+author = "E. Nesbit"
+year = 1901
+genre = "Fiction"
+categories = ["children", "short-stories", "fantasy", "humor"]
+tags = ["classic", "children", "fantasy", "dragons", "british", "short-stories"]
+language = "en"
+author_bio = "English author and poet who wrote many classic children's books."
+description = "Eight funny stories about dragons of every size, from the one that flies out of a picture book to the swarm that invades England, and the sensible children who deal with them."
+excerpt = "He happened to be building a Palace when the news came..."
+
+[look]
+gradient = "from-red-800 to-orange-950"
+accent = "#F87171"
+
+[cover]
+none = "Gutenberg's generated placeholder (title over abstract shapes, 'Project Gutenberg' label)"
+
+[source]
+gutenberg = 23661
+heads_only = true
+heads = '[IVX]+\. (?P<rest>[A-Z].*)'
+start = 'I\. The Book of Beasts'
+end = "Transcriber's Notes:"
+strip = "or The Heart of Stone and the Heart of Gold"
+
+[source.titles]
+"The Fiery Dragon," = "The Fiery Dragon, or The Heart of Stone and the Heart of Gold"
