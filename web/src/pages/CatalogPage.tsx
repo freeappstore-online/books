@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react'
+import { useMemo } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { CATALOG, CATEGORIES, GENRES } from '../data/catalog'
 import { EDITION } from '../data/edition'
@@ -8,11 +8,19 @@ import { NavBar } from '../components/NavBar'
 import { preparedCount } from '../hooks/preparedAudio'
 import { useOnline, usePlayableManifest } from '../hooks/offlineBooks'
 
+/** For searching: without case, accents or punctuation, so "bronte" and "winnie the pooh" find their books (books#75). */
+const plain = (text: string) =>
+  text.normalize('NFD').replace(/[\p{M}'’‘]/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+
+const SEARCHABLE = new Map(CATALOG.map(b => [b.id, plain([
+  b.title, b.author, LOCALE.genre(b.genre), ...b.tags,
+  ...CATEGORIES.filter(c => b.categories?.includes(c)).map(c => t(`category.${c}`)),
+].join(' '))]))
+
+const SORTS = ['title', 'author', 'year'] as const
+
 export function CatalogPage() {
-  const [genre, setGenre] = useState<string>('')
-  const [tag, setTag] = useState<string>('')
-  const [sort, setSort] = useState<'title' | 'author' | 'year'>('title')
-  // Audiobooks only (books#34) and the category (books#69): in the URL, so they survive going back from a book and can be linked
+  // Every filter is in the URL, so they survive going back from a book, can be linked, and the home button clears them
   const [params, setParams] = useSearchParams()
   const setParam = (name: string, value: string | null) => setParams(p => {
     if (value) p.set(name, value)
@@ -24,10 +32,15 @@ export function CatalogPage() {
   const audioOnly = params.get('audio') === '1'
   const setAudioOnly = (on: boolean) => setParam('audio', on ? '1' : null)
   const category = CATEGORIES.find(c => c === params.get('category')) ?? null
-  const setCategory = (c: string | null) => {
-    setTag('')
-    setParam('category', c)
-  }
+  const genre = GENRES.find(g => g === params.get('genre')) ?? ''
+  const sort = SORTS.find(s => s === params.get('sort')) ?? 'title'
+  // Each category has its own topics
+  const setCategory = (c: string | null) => setParams(p => {
+    p.delete('topic')
+    if (c) p.set('category', c)
+    else p.delete('category')
+    return p
+  }, { replace: true })
   // Offline, only saved books can be listened to (books#24)
   const manifest = usePlayableManifest()
   const online = useOnline()
@@ -36,32 +49,6 @@ export function CatalogPage() {
     () => CATALOG.map(book => ({ book, narrated: Boolean(manifest && preparedCount(manifest, book.id)) })),
     [manifest],
   )
-
-  const filtered = useMemo(() => {
-    let books = [...entries]
-
-    if (search) {
-      const q = search.toLowerCase()
-      books = books.filter(({ book }) =>
-        book.title.toLowerCase().includes(q) ||
-        book.author.toLowerCase().includes(q) ||
-        LOCALE.genre(book.genre).toLowerCase().includes(q) ||
-        book.tags.some(t => t.toLowerCase().includes(q)) ||
-        CATEGORIES.some(c => book.categories?.includes(c) && t(`category.${c}`).toLowerCase().includes(q))
-      )
-    }
-    if (category) books = books.filter(({ book }) => book.categories?.includes(category))
-    if (genre) books = books.filter(({ book }) => book.genre === genre)
-    if (tag) books = books.filter(({ book }) => book.tags.includes(tag))
-    if (audioOnly) books = books.filter(e => e.narrated)
-
-    books.sort((a, b) => {
-      if (sort === 'year') return a.book.year - b.book.year
-      return a.book[sort].localeCompare(b.book[sort])
-    })
-
-    return books
-  }, [entries, search, category, genre, tag, audioOnly, sort])
 
   // The most common tags of the category's books, without those on most of them ("classic") or named like a category
   const topics = useMemo(() => {
@@ -74,6 +61,25 @@ export function CatalogPage() {
       .slice(0, 30)
       .map(([name]) => name)
   }, [category])
+  const tag = topics.find(name => name === params.get('topic')) ?? ''
+
+  const filtered = useMemo(() => {
+    let books = [...entries]
+
+    const words = plain(search).split(' ')
+    books = books.filter(({ book }) => words.every(w => SEARCHABLE.get(book.id)!.includes(w)))
+    if (category) books = books.filter(({ book }) => book.categories?.includes(category))
+    if (genre) books = books.filter(({ book }) => book.genre === genre)
+    if (tag) books = books.filter(({ book }) => book.tags.includes(tag))
+    if (audioOnly) books = books.filter(e => e.narrated)
+
+    books.sort((a, b) => {
+      if (sort === 'year') return a.book.year - b.book.year
+      return a.book[sort].localeCompare(b.book[sort])
+    })
+
+    return books
+  }, [entries, search, category, genre, tag, audioOnly, sort])
 
   const filtering = Boolean(search || category || genre || tag || audioOnly)
 
@@ -110,7 +116,7 @@ export function CatalogPage() {
           {CATEGORIES.length === 0 && (
             <select
               value={genre}
-              onChange={e => setGenre(e.target.value)}
+              onChange={e => setParam('genre', e.target.value)}
               aria-label={t('catalog.genre')}
               className="flex-1 w-0 min-w-24 md:w-auto md:flex-none min-h-10 md:min-h-8 bg-surface border border-border rounded-lg px-2 py-1 text-text text-base md:text-xs"
             >
@@ -120,7 +126,7 @@ export function CatalogPage() {
           )}
           <select
             value={tag}
-            onChange={e => setTag(e.target.value)}
+            onChange={e => setParam('topic', e.target.value)}
             aria-label={t('catalog.topic')}
             className="flex-1 w-0 min-w-24 md:w-auto md:flex-none min-h-10 md:min-h-8 bg-surface border border-border rounded-lg px-2 py-1 text-text text-base md:text-xs"
           >
@@ -129,7 +135,7 @@ export function CatalogPage() {
           </select>
           <select
             value={sort}
-            onChange={e => setSort(e.target.value as 'title' | 'author' | 'year')}
+            onChange={e => setParam('sort', e.target.value === 'title' ? null : e.target.value)}
             aria-label={t('catalog.sort')}
             className="flex-1 w-0 min-w-24 md:w-auto md:flex-none min-h-10 md:min-h-8 bg-surface border border-border rounded-lg px-2 py-1 text-text text-base md:text-xs"
           >

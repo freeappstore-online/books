@@ -94,6 +94,46 @@ test('the top bar searches the catalogue from any page (books#71)', async ({ pag
   await expect.poll(() => listed(page).count()).toBeGreaterThan(1)
 })
 
+test('search matches each word anywhere, without accents or punctuation (books#75)', async ({ page }) => {
+  await page.goto('/')
+  const search = page.getByLabel('Search books')
+  for (const [query, slug] of [
+    ['dracula ', 'dracula'],
+    ['les miserables', 'les-miserables'],
+    ['MISÉRABLES', 'les-miserables'],
+    ['alice’s carroll', SLUG],
+    ['alices adventures', SLUG],
+    ['milton paradise', 'paradise-lost'],
+  ]) {
+    await search.fill(query)
+    await expect(listed(page), query).toHaveCount(1)
+    await expect(listed(page).first()).toHaveAttribute('href', `/read/${slug}/`)
+  }
+  await search.fill('dracula milton')
+  await expect(listed(page)).toHaveCount(0)
+})
+
+test('topic and sort survive going back from a book, and the home button clears them (books#75)', async ({ page }) => {
+  await page.goto('/')
+  const all = await listed(page).count()
+  const topic = page.getByLabel('Topic')
+  await topic.selectOption('american')
+  await page.getByLabel('Sort').selectOption('year')
+  await expect(listed(page)).toHaveCount(4)
+  const first = await listed(page).first().getAttribute('href')
+  await listed(page).first().click()
+  await page.waitForSelector('article h2')
+  await page.goBack()
+  await expect(topic).toHaveValue('american')
+  await expect(page.getByLabel('Sort')).toHaveValue('year')
+  await expect(listed(page)).toHaveCount(4)
+  await expect(listed(page).first()).toHaveAttribute('href', first!)
+
+  await page.locator('header').getByRole('link', { name: 'Browse books', exact: true }).click()
+  await expect(topic).toHaveValue('')
+  await expect(listed(page)).toHaveCount(all)
+})
+
 test('the front page starts with the books: no shelves, and a compact filter bar (books#73)', async ({ page, isMobile }) => {
   await page.addInitScript(() => localStorage.setItem('bp-reading-progress', JSON.stringify({
     dracula: { chapterIdx: 2, totalChapters: 27, scroll: 0.5, fraction: 0.2, lastRead: 1 },
