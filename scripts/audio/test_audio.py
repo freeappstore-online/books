@@ -95,14 +95,27 @@ class Community(unittest.TestCase):
     """Community narration jobs (books#66): one per chapter the dataset lacks, the chapter text as is."""
 
     def test_jobs_for_chapters_without_audio(self):
-        from community import community_jobs
+        from community import community_jobs, priorities
         chapters = json.load(open(os.path.join(CATALOG, f"{ALICE}.json")))["chapters"]
         files = {f"af_heart/{ALICE}/{i}.m4a" for i in range(len(chapters)) if i != 3}
         jobs, too_long = community_jobs(CATALOG, "af_heart", files, [ALICE])
-        self.assertEqual(jobs, [{"key": f"{ALICE}/3", "input": {"text": chapters[3]["content"]}}])
+        self.assertEqual(jobs, [{"key": f"{ALICE}/3", "input": {"text": chapters[3]["content"]},
+                                 "priority": priorities(CATALOG)[ALICE]}])
         self.assertEqual(too_long, [])
         # bf_emma has no audio at all: every chapter
         self.assertEqual(len(community_jobs(CATALOG, "bf_emma", files, [ALICE])[0]), len(chapters))
+
+    def test_kids_books_come_first_then_the_shortest(self):
+        from community import priorities
+        with tempfile.TemporaryDirectory() as d:
+            os.mkdir(os.path.join(d, "texts"))
+            books = {"novel": ([], 900), "essay": ([], 100), "long-tale": (["children"], 500), "tale": (["children"], 50)}
+            for slug, (_, n) in books.items():
+                with open(os.path.join(d, "texts", f"{slug}.json"), "w") as f:
+                    f.write("x" * n)
+            with open(os.path.join(d, "books.json"), "w") as f:
+                json.dump([{"id": s, "categories": c} for s, (c, _) in books.items()], f)
+            self.assertEqual(priorities(os.path.join(d, "texts")), {"tale": 1000, "long-tale": 999, "essay": 998, "novel": 997})
 
     def test_a_revised_text_is_keyed_by_its_folder(self):
         from community import community_jobs

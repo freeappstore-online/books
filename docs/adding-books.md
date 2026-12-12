@@ -324,7 +324,10 @@ gh workflow run community-narration.yml -R freeappstore-online/books -f books="n
   input exactly the chapter's `content`, so the timings a device sends are offsets into the catalogue
   text, as `timings.json` is. Chapters over 100,000 characters (the platform's limit, about 25 chapters)
   are left to *Generate audio* and listed as warnings.
-- Re-running sends the same jobs again, which changes nothing. A chapter whose text has changed since
+- **Order:** kids' books are narrated first, then the others, the shortest book first in both. Each job's
+  `priority` says so, and a run moves jobs already queued to their place, so a short new book doesn't wait
+  behind the novels queued before it.
+- Re-running sends the same jobs again, which changes nothing else. A chapter whose text has changed since
   it was queued (without a new `narrationRevision`) is refused with a 409 that names its key.
 - The job set is `audio.communitySet` in `edition/config.json`: Kokoro `v1.0`, `{voice}` = the edition's
   `audio.voice`, `audio/mp4`, one replica. The first run creates it, commits the id and redeploys the

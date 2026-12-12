@@ -10,6 +10,9 @@ narrationRevision, as its folder in the dataset), input the chapter's `content` 
 generate.py narrates it, so the timings a device sends are offsets into the catalogue text. A chapter
 counts as narrated once REPO has VOICE/<slug>/<chapter>.m4a, as in plan.py.
 
+Kids' books are narrated first, then the others, shortest book first in both: each job's `priority` says
+so (platform#1000), and queued jobs take the new order when they are sent again.
+
 The edition's job set is `audio.communitySet` in edition/config.json: Kokoro v1.0, the edition's
 voice, audio/mp4. Without one, a set is created and its id written there (the workflow commits it).
 The platform is called with the GitHub Actions OIDC token of this run, which it accepts only from
@@ -24,12 +27,23 @@ AUDIENCE = API
 MODEL = {"model": "kokoro", "modelVersion": "v1.0"}  # Kokoro v1.0, as the Android app declares it
 MAX_TEXT = 100_000  # characters the platform takes per job
 MAX_BYTES = 25_000_000  # the platform's cap; ~80 min at the web app's 40 kbps
+MAX_PRIORITY = 1000  # the platform's range is 0 to 1000, highest first
 BATCH_JOBS, BATCH_CHARS = 500, 4_000_000  # per request: the platform takes 500 jobs and 8 MB
+
+
+def priorities(catalog: str) -> dict[str, int]:
+    """Each book's priority: kids' books first, then shortest first; all of a book's chapters share it."""
+    with open(os.path.join(os.path.dirname(os.path.abspath(catalog)), "books.json"), encoding="utf-8") as f:
+        books = json.load(f)
+    size = {b["id"]: os.path.getsize(os.path.join(catalog, f"{b['id']}.json")) for b in books}
+    order = sorted(books, key=lambda b: ("children" not in b.get("categories", []), size[b["id"]], b["id"]))
+    return {b["id"]: max(0, MAX_PRIORITY - i) for i, b in enumerate(order)}
 
 
 def community_jobs(catalog: str, voice: str, files: set[str], slugs: list[str]) -> tuple[list[dict], list[str]]:
     """The jobs for the named books' chapters without audio in `files`, and the keys too long for one job."""
     jobs, too_long = [], []
+    priority = priorities(catalog)
     for slug in slugs:
         prefix = audio_prefix(catalog, voice, slug)
         for i, ch in enumerate(json.load(open(os.path.join(catalog, f"{slug}.json")))["chapters"]):
@@ -40,7 +54,7 @@ def community_jobs(catalog: str, voice: str, files: set[str], slugs: list[str]) 
             if len(text.encode("utf-16-le")) // 2 > MAX_TEXT:  # the platform counts JavaScript string length
                 too_long.append(key)
             else:
-                jobs.append({"key": key, "input": {"text": text}})
+                jobs.append({"key": key, "input": {"text": text}, "priority": priority[slug]})
     return jobs, too_long
 
 
@@ -93,9 +107,9 @@ if __name__ == "__main__":
     print(f"{len(jobs)} chapter(s) without narration in {len({j['key'].split('/')[0] for j in jobs})} book(s), "
           f"{sum(len(j['input']['text']) for j in jobs)} characters")
     if dry_run:
-        for job in jobs:
+        for job in sorted(jobs, key=lambda j: -j["priority"]):
             text = job["input"]["text"]
-            print(f"  {job['key']}: {len(text)} chars, {text[:60]!r}")
+            print(f"  {job['priority']} {job['key']}: {len(text)} chars, {text[:60]!r}")
         sys.exit(0)
     if not jobs:
         sys.exit(0)
