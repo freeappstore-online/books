@@ -2,6 +2,7 @@ title = "Washington Square"
 author = "Henry James"
 year = 1880
 genre = "Fiction"
+categories = ["romance", "society"]
 tags = ["classic", "american", "new york", "family", "romance"]
 language = 'en'
 author_bio = "American-British novelist. Master of psychological fiction and the literary novella."

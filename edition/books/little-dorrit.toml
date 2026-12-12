@@ -2,6 +2,7 @@ title = "Little Dorrit"
 author = "Charles Dickens"
 year = 1857
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "victorian", "debt", "social commentary"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

@@ -2,6 +2,7 @@ title = "Paradise Lost"
 author = "John Milton"
 year = 1667
 genre = "Poetry"
+categories = ["plays-poetry"]
 tags = ["classic", "british", "epic", "religion", "bible"]
 language = 'en'
 author_bio = "English poet and polemicist, author of Paradise Lost."

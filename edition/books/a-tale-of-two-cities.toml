@@ -2,6 +2,7 @@ title = "A Tale of Two Cities"
 author = "Charles Dickens"
 year = 1859
 genre = "Fiction"
+categories = ["history"]
 tags = ["classic", "historical", "revolution", "british"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

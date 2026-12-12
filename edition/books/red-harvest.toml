@@ -2,6 +2,7 @@ title = "Red Harvest"
 author = "Dashiell Hammett"
 year = 1929
 genre = "Fiction"
+categories = ["mystery"]
 tags = ["classic", "american", "noir", "crime", "hard-boiled"]
 language = 'en'
 author_bio = "American author of hard-boiled detective novels. Former Pinkerton detective."

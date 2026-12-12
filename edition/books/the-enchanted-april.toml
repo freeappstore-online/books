@@ -2,6 +2,7 @@ title = "The Enchanted April"
 author = "Elizabeth von Arnim"
 year = 1922
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "british", "romance", "italy", "women"]
 language = 'en'
 author_bio = "British novelist known for her witty, semi-autobiographical novels set in lush gardens."

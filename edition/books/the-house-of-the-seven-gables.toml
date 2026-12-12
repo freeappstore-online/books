@@ -2,6 +2,7 @@ title = "The House of the Seven Gables"
 author = "Nathaniel Hawthorne"
 year = 1851
 genre = "Fiction"
+categories = ["horror"]
 tags = ["classic", "american", "gothic", "family", "new england"]
 language = 'en'
 author_bio = "American novelist and short story writer, a central figure of American Romanticism."

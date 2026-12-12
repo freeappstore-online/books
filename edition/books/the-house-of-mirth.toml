@@ -2,6 +2,7 @@ title = "The House of Mirth"
 author = "Edith Wharton"
 year = 1905
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "social", "gilded-age", "tragedy"]
 language = 'en'
 author_bio = "American novelist. Won the Pulitzer Prize."

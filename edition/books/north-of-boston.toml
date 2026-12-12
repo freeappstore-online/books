@@ -2,6 +2,7 @@ title = "North of Boston"
 author = "Robert Frost"
 year = 1914
 genre = "Poetry"
+categories = ["plays-poetry"]
 tags = ["classic", "american", "poetry", "rural", "nature"]
 language = 'en'
 author_bio = "American poet. Four-time Pulitzer Prize winner. Master of rural New England verse."

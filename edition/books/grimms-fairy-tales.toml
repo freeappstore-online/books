@@ -2,6 +2,7 @@ title = "Grimms' Fairy Tales"
 author = "Brothers Grimm"
 year = 1812
 genre = "Fiction"
+categories = ["children", "fantasy", "short-stories"]
 tags = ["classic", "german", "fairy-tales", "children", "folklore"]
 language = 'en'
 author_bio = "German academics and authors who collected and published folklore. Their tales shaped children's literature worldwide."

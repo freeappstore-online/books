@@ -2,6 +2,7 @@ title = "Thus Spoke Zarathustra"
 author = "Friedrich Nietzsche"
 year = 1883
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "existentialism", "classic", "german"]
 language = 'en'
 author_bio = "German philosopher whose radical ideas about morality, existence, and power reshaped modern thought."

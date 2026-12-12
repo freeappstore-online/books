@@ -2,6 +2,7 @@ title = "Beyond Good and Evil"
 author = "Friedrich Nietzsche"
 year = 1886
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "morality", "german", "classic", "existentialism"]
 language = 'en'
 author_bio = "German philosopher whose radical ideas about morality, existence, and power reshaped modern thought."

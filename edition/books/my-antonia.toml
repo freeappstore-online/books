@@ -2,6 +2,7 @@ title = "My Antonia"
 author = "Willa Cather"
 year = 1918
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "frontier", "immigration", "prairie"]
 language = 'en'
 author_bio = "American novelist. Pulitzer Prize winner. Celebrated the spirit of the American frontier."

@@ -2,6 +2,7 @@ title = "Lady Chatterley's Lover"
 author = "D. H. Lawrence"
 year = 1928
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "british", "romance", "controversial", "modernist"]
 language = 'en'
 author_bio = "English novelist and poet. Explored human sexuality and emotional life in industrial England."

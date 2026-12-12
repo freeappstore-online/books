@@ -2,6 +2,7 @@ title = "A Little Princess"
 author = "Frances Hodgson Burnett"
 year = 1905
 genre = "Fiction"
+categories = ["children"]
 tags = ["classic", "children", "boarding school", "imagination", "kindness"]
 language = 'en'
 author_bio = 'British-American novelist and playwright. Best known for her children\'

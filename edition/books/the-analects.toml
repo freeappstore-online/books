@@ -2,6 +2,7 @@ title = "The Analects"
 author = "Confucius"
 year = -475
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "chinese", "ethics", "wisdom", "classic"]
 language = 'en'
 author_bio = "Chinese philosopher and teacher whose teachings shaped Chinese ethics and government for two thousand years."

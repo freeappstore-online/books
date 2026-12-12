@@ -2,6 +2,7 @@ title = "The Master of Ballantrae"
 author = "Robert Louis Stevenson"
 year = 1889
 genre = "Fiction"
+categories = ["adventure", "history"]
 tags = ["classic", "scottish", "adventure", "brothers", "historical"]
 language = 'en'
 author_bio = "Scottish novelist and travel writer, master of adventure fiction."

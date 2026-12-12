@@ -2,6 +2,7 @@ title = "Oliver Twist"
 author = "Charles Dickens"
 year = 1838
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "social", "poverty", "victorian"]
 language = 'en'
 author_bio = "English novelist who created some of the world's best-known fictional characters."

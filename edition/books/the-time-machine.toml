@@ -2,6 +2,7 @@ title = "The Time Machine"
 author = "H.G. Wells"
 year = 1895
 genre = "Fiction"
+categories = ["fantasy"]
 tags = ["science fiction", "classic", "time travel", "dystopia"]
 language = 'en'
 author_bio = "English writer, the father of science fiction, who imagined alien invasions, time travel, and invisible men."

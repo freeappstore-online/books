@@ -2,6 +2,7 @@ title = "The Scarlet Pimpernel"
 author = "Baroness Orczy"
 year = 1905
 genre = "Fiction"
+categories = ["adventure", "history"]
 tags = ["classic", "adventure", "historical", "french-revolution", "disguise"]
 language = 'en'
 author_bio = "Hungarian-born British novelist, creator of one of fiction's first masked heroes."

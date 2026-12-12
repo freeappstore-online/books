@@ -6,6 +6,9 @@
     "authorBio": "English novelist and social critic, the greatest of the Victorian era.",
     "year": 1843,
     "genre": "Fiction",
+    "categories": [
+      "children"
+    ],
     "tags": [
       "classic",
       "christmas",
@@ -28,6 +31,10 @@
     "authorBio": "English writer, mathematician, and photographer. Known for his wordplay and imaginative fiction.",
     "year": 1865,
     "genre": "Fiction",
+    "categories": [
+      "children",
+      "fantasy"
+    ],
     "tags": [
       "fantasy",
       "classic",

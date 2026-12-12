@@ -2,6 +2,7 @@ title = "Jane Eyre"
 author = "Charlotte Brontë"
 year = 1847
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "romance", "gothic", "british", "feminist"]
 language = 'en'
 author_bio = "English novelist whose passionate, complex heroines broke the mold of Victorian fiction."

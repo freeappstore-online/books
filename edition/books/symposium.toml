@@ -2,6 +2,7 @@ title = "Symposium"
 author = "Plato"
 year = -385
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "greek", "love", "dialogue", "classic"]
 language = 'en'
 author_bio = "Ancient Greek philosopher, student of Socrates, founder of the Academy in Athens."

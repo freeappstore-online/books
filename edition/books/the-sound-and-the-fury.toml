@@ -2,6 +2,7 @@ title = "The Sound and the Fury"
 author = "William Faulkner"
 year = 1929
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "modernist", "southern-gothic", "experimental"]
 language = 'en'
 author_bio = "American novelist. Nobel Prize in Literature 1949. Master of experimental narrative and the American South."

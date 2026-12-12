@@ -2,6 +2,7 @@ title = "The Memoirs of Sherlock Holmes"
 author = "Arthur Conan Doyle"
 year = 1894
 genre = "Fiction"
+categories = ["mystery", "short-stories"]
 tags = ["mystery", "detective", "classic", "british", "short-stories"]
 language = 'en'
 author_bio = "British writer and physician who created the legendary detective Sherlock Holmes."

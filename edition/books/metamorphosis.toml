@@ -2,6 +2,7 @@ title = "The Metamorphosis"
 author = "Franz Kafka"
 year = 1915
 genre = "Fiction"
+categories = ["philosophy"]
 tags = ["surreal", "existential", "classic", "novella", "absurd"]
 language = 'en'
 author_bio = "Bohemian novelist whose surreal, existential works became synonymous with the absurd and alienating modern condition."

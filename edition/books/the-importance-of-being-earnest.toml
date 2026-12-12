@@ -2,6 +2,7 @@ title = "The Importance of Being Earnest"
 author = "Oscar Wilde"
 year = 1895
 genre = "Drama"
+categories = ["humor", "plays-poetry"]
 tags = ["classic", "comedy", "satire", "british", "play"]
 language = 'en'
 author_bio = "Irish poet and playwright, renowned for his wit and flamboyant style."

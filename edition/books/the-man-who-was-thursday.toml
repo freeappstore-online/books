@@ -2,6 +2,7 @@ title = "The Man Who Was Thursday"
 author = "G. K. Chesterton"
 year = 1908
 genre = "Fiction"
+categories = ["mystery"]
 tags = ["classic", "mystery", "philosophical", "british", "spy"]
 language = 'en'
 author_bio = "English writer, philosopher, and literary critic. Known for wit and paradox."

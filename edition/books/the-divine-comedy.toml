@@ -2,6 +2,7 @@ title = "The Divine Comedy"
 author = "Dante Alighieri"
 year = 1320
 genre = "Poetry"
+categories = ["plays-poetry"]
 tags = ["classic", "italian", "epic", "religion", "afterlife"]
 language = 'en'
 author_bio = "Italian poet of the late Middle Ages, father of the Italian language."

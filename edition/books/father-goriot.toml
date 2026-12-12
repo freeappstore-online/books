@@ -2,6 +2,7 @@ title = "Father Goriot"
 author = "Honoré de Balzac"
 year = 1835
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "french", "paris", "family", "social commentary"]
 language = 'en'
 author_bio = "French novelist and playwright whose vast Human Comedy portrays French society after Napoleon."

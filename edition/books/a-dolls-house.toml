@@ -2,6 +2,7 @@ title = "A Doll's House"
 author = "Henrik Ibsen"
 year = 1879
 genre = "Drama"
+categories = ["society", "plays-poetry"]
 tags = ["classic", "play", "feminist", "norwegian", "social"]
 language = 'en'
 author_bio = "Norwegian playwright. Father of modern realistic drama."

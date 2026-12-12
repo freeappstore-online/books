@@ -2,6 +2,7 @@ title = "The Wonderful Wizard of Oz"
 author = "L. Frank Baum"
 year = 1900
 genre = "Fiction"
+categories = ["children", "fantasy"]
 tags = ["classic", "children", "fantasy", "adventure", "american"]
 language = 'en'
 author_bio = "American author best known for creating the magical Land of Oz."

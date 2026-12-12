@@ -2,6 +2,7 @@ title = "Ethan Frome"
 author = "Edith Wharton"
 year = 1911
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "tragedy", "rural", "winter"]
 language = 'en'
 author_bio = "American novelist. Won the Pulitzer Prize. Known for sharp portrayals of society."

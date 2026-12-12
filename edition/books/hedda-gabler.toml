@@ -2,6 +2,7 @@ title = "Hedda Gabler"
 author = "Henrik Ibsen"
 year = 1890
 genre = "Drama"
+categories = ["society", "plays-poetry"]
 tags = ["classic", "norwegian", "tragedy", "marriage", "psychological"]
 language = 'en'
 author_bio = "Norwegian playwright. Father of modern realistic drama."

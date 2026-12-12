@@ -2,6 +2,7 @@ title = "Fathers and Sons"
 author = "Ivan Turgenev"
 year = 1862
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "russian", "generations", "nihilism", "family"]
 language = 'en'
 author_bio = "Russian novelist and playwright, the first Russian writer widely read in the West."

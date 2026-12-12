@@ -2,6 +2,7 @@ title = "The Last of the Mohicans"
 author = "James Fenimore Cooper"
 year = 1826
 genre = "Fiction"
+categories = ["adventure", "history"]
 tags = ["classic", "american", "adventure", "frontier", "historical"]
 language = 'en'
 author_bio = "American novelist of the frontier and the sea, one of the first internationally popular American writers."

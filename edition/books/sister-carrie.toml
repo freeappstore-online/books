@@ -2,6 +2,7 @@ title = "Sister Carrie"
 author = "Theodore Dreiser"
 year = 1900
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "naturalism", "urban", "ambition"]
 language = 'en'
 author_bio = "American novelist and journalist. Pioneer of naturalism in American fiction."

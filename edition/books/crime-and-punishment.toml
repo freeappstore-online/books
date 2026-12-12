@@ -2,6 +2,7 @@ title = "Crime and Punishment"
 author = "Fyodor Dostoevsky"
 year = 1866
 genre = "Fiction"
+categories = ["mystery", "philosophy"]
 tags = ["classic", "philosophy", "russian", "psychology", "crime"]
 language = 'en'
 author_bio = "Russian novelist and philosopher, one of the greatest psychologists in world literature."

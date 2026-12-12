@@ -2,6 +2,7 @@ title = "Pygmalion"
 author = "George Bernard Shaw"
 year = 1913
 genre = "Drama"
+categories = ["humor", "plays-poetry"]
 tags = ["classic", "comedy", "british", "play", "social"]
 language = 'en'
 author_bio = "Irish playwright and Nobel Prize winner. Known for his wit and social criticism."

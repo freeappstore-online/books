@@ -2,6 +2,7 @@ title = "Narrative of the Life of Frederick Douglass"
 author = "Frederick Douglass"
 year = 1845
 genre = "Non-Fiction"
+categories = ["true-stories"]
 tags = ["classic", "american", "autobiography", "slavery", "social-justice"]
 language = 'en'
 author_bio = "American social reformer, abolitionist, and statesman. Born into slavery, became a national leader."

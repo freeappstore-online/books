@@ -2,6 +2,7 @@ title = "The Blue Castle"
 author = "L. M. Montgomery"
 year = 1926
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "canadian", "romance", "coming-of-age", "nature"]
 language = 'en'
 author_bio = "Canadian author best known for Anne of Green Gables. Wrote warmly about small-town life."

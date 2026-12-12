@@ -2,6 +2,7 @@ title = "Life on the Mississippi"
 author = "Mark Twain"
 year = 1883
 genre = "Non-Fiction"
+categories = ["humor", "true-stories"]
 tags = ["memoir", "travel", "american", "river", "humor"]
 language = 'en'
 author_bio = "American writer, humorist, and lecturer, the father of American literature."

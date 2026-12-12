@@ -2,6 +2,7 @@ title = "The Return of Sherlock Holmes"
 author = "Arthur Conan Doyle"
 year = 1905
 genre = "Fiction"
+categories = ["mystery", "short-stories"]
 tags = ["mystery", "detective", "classic", "british", "sherlock holmes"]
 language = 'en'
 author_bio = "British writer and physician who created the legendary detective Sherlock Holmes."

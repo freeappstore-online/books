@@ -1,12 +1,13 @@
 import { useState, useMemo } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { CATALOG, GENRES, ALL_TAGS } from '../data/catalog'
+import { CATALOG, CATEGORIES, GENRES } from '../data/catalog'
 import { readPath, type CatalogBook } from '../data/book'
 import { EDITION } from '../data/edition'
 import { LOCALE, t } from '../locales'
+import { AudiobookPill, BookList } from '../components/BookList'
 import { BookCover } from '../components/BookCover'
 import { NavBar } from '../components/NavBar'
-import { booksInProgress, progressPercent, useFinished, type BookProgress } from '../hooks/useReadingProgress'
+import { booksInProgress, progressPercent, useFinished } from '../hooks/useReadingProgress'
 import { useAudioPlayer } from '../hooks/useAudioPlayer'
 import { ListenButton } from '../components/ListenButton'
 import { preparedCount, usePreparedManifest } from '../hooks/preparedAudio'
@@ -17,14 +18,20 @@ export function CatalogPage() {
   const [genre, setGenre] = useState<string>('')
   const [tag, setTag] = useState<string>('')
   const [sort, setSort] = useState<'title' | 'author' | 'year'>('title')
-  // Audiobooks only (books#34): in the URL, so it survives going back from a book and can be linked
+  // Audiobooks only (books#34) and the category (books#69): in the URL, so they survive going back from a book and can be linked
   const [params, setParams] = useSearchParams()
-  const audioOnly = params.get('audio') === '1'
-  const setAudioOnly = (on: boolean) => setParams(p => {
-    if (on) p.set('audio', '1')
-    else p.delete('audio')
+  const setParam = (name: string, value: string | null) => setParams(p => {
+    if (value) p.set(name, value)
+    else p.delete(name)
     return p
   }, { replace: true })
+  const audioOnly = params.get('audio') === '1'
+  const setAudioOnly = (on: boolean) => setParam('audio', on ? '1' : null)
+  const category = CATEGORIES.find(c => c === params.get('category')) ?? null
+  const setCategory = (c: string | null) => {
+    setTag('')
+    setParam('category', c)
+  }
   // Offline, only saved books can be listened to (books#24)
   const manifest = usePlayableManifest()
   const { saved } = useOfflineBooks()
@@ -50,9 +57,11 @@ export function CatalogPage() {
         book.title.toLowerCase().includes(q) ||
         book.author.toLowerCase().includes(q) ||
         LOCALE.genre(book.genre).toLowerCase().includes(q) ||
-        book.tags.some(t => t.toLowerCase().includes(q))
+        book.tags.some(t => t.toLowerCase().includes(q)) ||
+        CATEGORIES.some(c => book.categories?.includes(c) && t(`category.${c}`).toLowerCase().includes(q))
       )
     }
+    if (category) books = books.filter(({ book }) => book.categories?.includes(category))
     if (genre) books = books.filter(({ book }) => book.genre === genre)
     if (tag) books = books.filter(({ book }) => book.tags.includes(tag))
     if (audioOnly) books = books.filter(e => e.narrated)
@@ -63,18 +72,21 @@ export function CatalogPage() {
     })
 
     return books
-  }, [entries, search, genre, tag, audioOnly, sort])
+  }, [entries, search, category, genre, tag, audioOnly, sort])
 
-  const player = useAudioPlayer()
-  const finished = useFinished()
-  // Listened shares need every narrated book's lengths, playable now or not
-  const fullManifest = usePreparedManifest()
-  const progress = useMemo(
-    () => new Map(booksInProgress(player.history, fullManifest, finished).map(p => [p.slug, p])),
-    [player.history, fullManifest, finished],
-  )
+  // The most common tags of the category's books, without those on most of them ("classic") or named like a category
+  const topics = useMemo(() => {
+    const books = CATALOG.filter(b => !category || b.categories?.includes(category))
+    const counts = new Map<string, number>()
+    for (const name of books.flatMap(b => b.tags)) counts.set(name, (counts.get(name) ?? 0) + 1)
+    return [...counts]
+      .filter(([name, n]) => n > 1 && n <= books.length / 2 && !CATEGORIES.some(c => c === name))
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 12)
+      .map(([name]) => name)
+  }, [category])
 
-  const filtering = Boolean(search || genre || tag || audioOnly)
+  const filtering = Boolean(search || category || genre || tag || audioOnly)
   const featured = entries.slice(0, 4)
   const audiobooks = entries.filter(e => e.narrated).slice(0, 4)
 
@@ -140,8 +152,25 @@ export function CatalogPage() {
             </div>
           </div>
 
-          {/* Phones: one row that scrolls sideways, so 40 px chips don't push the books down */}
-          <div className="flex gap-2 overflow-x-auto -mx-4 px-4 md:mx-0 md:px-0 md:flex-wrap md:overflow-visible">
+          {/* Phones: each row scrolls sideways, so 40 px chips don't push the books down */}
+          {CATEGORIES.length > 0 && (
+            <div role="group" aria-label={t('catalog.categories')} className="flex gap-2 overflow-x-auto -mx-4 px-4 mb-3 md:mx-0 md:px-0 md:flex-wrap md:overflow-visible">
+              {[null, ...CATEGORIES].map(c => (
+                <button
+                  key={c}
+                  onClick={() => setCategory(c)}
+                  aria-pressed={category === c}
+                  className={`shrink-0 min-h-10 rounded-lg border px-4 py-2 text-sm font-semibold transition ${
+                    category === c ? 'bg-accent border-accent text-btn-text' : 'bg-surface border-border text-text hover:border-accent'
+                  }`}
+                >
+                  {c ? t(`category.${c}`) : t('catalog.allCategories')}
+                </button>
+              ))}
+            </div>
+          )}
+
+          <div role="group" aria-label={t('catalog.topics')} className="flex gap-2 overflow-x-auto -mx-4 px-4 md:mx-0 md:px-0 md:flex-wrap md:overflow-visible">
             {tag && (
               <button
                 onClick={() => setTag('')}
@@ -151,7 +180,7 @@ export function CatalogPage() {
                 {tag} &times;
               </button>
             )}
-            {ALL_TAGS.filter(t => t !== tag).slice(0, 12).map(t => (
+            {topics.filter(t => t !== tag).map(t => (
               <button
                 key={t}
                 onClick={() => setTag(t)}
@@ -194,22 +223,15 @@ export function CatalogPage() {
       <section className="px-4 md:px-6 pb-20 max-w-6xl mx-auto">
         <h2 className="text-sm font-semibold text-text-dim uppercase tracking-wider mb-4 md:mb-6">
           {filtering
-            ? t(audioOnly && !search && !genre && !tag ? 'catalog.audiobookCount' : 'catalog.resultCount', { count: filtered.length })
+            ? t(audioOnly && !search && !category && !genre && !tag ? 'catalog.audiobookCount' : 'catalog.resultCount', { count: filtered.length })
             : t('catalog.allBooks')}
         </h2>
-        <div className="grid gap-3 md:gap-4">
-          {filtered.map(({ book, narratedChapters }) => (
-            <BookListItem
-              key={book.id} book={book} narrated={narratedChapters} saved={Boolean(saved[book.id])} online={online}
-              progress={progress.get(book.id)} finished={Boolean(finished[book.id])}
-            />
-          ))}
-          {filtered.length === 0 && (
-            <p className="text-text-muted py-12 text-center">
-              {t(audioOnly && !manifest ? 'catalog.loadingAudiobooks' : audioOnly && !online ? 'catalog.noAudiobooksOffline' : 'catalog.noMatch')}
-            </p>
-          )}
-        </div>
+        <BookList books={filtered.map(e => e.book)} />
+        {filtered.length === 0 && (
+          <p className="text-text-muted py-12 text-center">
+            {t(audioOnly && !manifest ? 'catalog.loadingAudiobooks' : audioOnly && !online ? 'catalog.noAudiobooksOffline' : 'catalog.noMatch')}
+          </p>
+        )}
       </section>
       </main>
 
@@ -230,53 +252,6 @@ function ShelfBook({ book, narrated, className }: { book: CatalogBook; narrated:
       <div className="mt-2 flex items-center justify-between gap-2">
         <p className="text-xs md:text-sm text-text-muted group-hover:text-text transition">{LOCALE.readTime(book.readMinutes)}</p>
         {narrated > 0 && <AudiobookPill narrated={narrated} chapters={book.chapters} />}
-      </div>
-    </Link>
-  )
-}
-
-function BookListItem({ book, narrated, saved, online, progress, finished }: {
-  book: CatalogBook; narrated: number; saved: boolean; online: boolean; progress?: BookProgress; finished: boolean
-}) {
-  const pct = progress ? progressPercent(progress) : 0
-
-  return (
-    <Link
-      to={readPath(book.id)}
-      className={`group flex gap-3 md:gap-5 bg-surface border border-border rounded-lg p-3 md:p-4 hover:border-accent transition ${!online && !saved ? 'opacity-40' : ''}`}
-    >
-      <BookCover book={book} size="sm" />
-      <div className="flex-1 min-w-0">
-        {/* Wraps (and long words break) when the interface text is large on a phone */}
-        <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1">
-          <div className="min-w-0">
-            <h3 className="font-display text-base md:text-lg [overflow-wrap:anywhere] group-hover:text-accent transition">{book.title}</h3>
-            <p className="text-xs md:text-sm text-text-muted mt-0.5">{book.author} &middot; {LOCALE.year(book.year)} &middot; {LOCALE.genre(book.genre)}</p>
-          </div>
-          {narrated > 0 && <AudiobookPill narrated={narrated} chapters={book.chapters} />}
-        </div>
-
-        <p className="text-xs md:text-sm text-text-dim mt-1.5 md:mt-2 line-clamp-2 hidden sm:block">{book.description}</p>
-
-        <div className="flex gap-1.5 md:gap-2 mt-2 md:mt-3 flex-wrap items-center">
-          {book.tags.slice(0, 3).map(t => (
-            <span key={t} className="text-[11px] md:text-xs px-1.5 md:px-2 py-0.5 rounded-full border border-border text-text-dim">{t}</span>
-          ))}
-          <span className="text-[11px] md:text-xs text-text-dim ml-auto flex flex-wrap justify-end items-center gap-x-2">
-            {saved && <span className="text-success">{t('offline.saved')}</span>}
-            {!saved && !online && <span>{t('catalog.notSaved')}</span>}
-            {!finished && pct > 0 && (
-              <span className="inline-flex items-center gap-1">
-                <span className="inline-block w-12 h-1 bg-surface-hover rounded-full overflow-hidden">
-                  <span className="block h-full bg-accent rounded-full" style={{ width: `${pct}%` }} />
-                </span>
-                <span className="text-accent">{t('progress.percent', { pct })}</span>
-              </span>
-            )}
-            {finished && <span className="text-success">{t('progress.finished')}</span>}
-            {LOCALE.readTime(book.readMinutes)}
-          </span>
-        </div>
       </div>
     </Link>
   )
@@ -320,14 +295,5 @@ function ContinueShelf({ entries, dim }: { entries: { book: CatalogBook; narrate
         })}
       </div>
     </section>
-  )
-}
-
-/** Partly narrated books say how many chapters can be listened to (books#31). */
-function AudiobookPill({ narrated, chapters }: { narrated: number; chapters: number }) {
-  return (
-    <span className="shrink-0 rounded-full bg-success-soft px-2 py-1 text-[11px] font-semibold text-success">
-      {narrated < chapters ? t('catalog.audiobookPartial', { narrated, chapters }) : t('catalog.audiobook')}
-    </span>
   )
 }

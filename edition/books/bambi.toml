@@ -2,6 +2,7 @@ title = "Bambi, a Life in the Woods"
 author = "Felix Salten"
 year = 1923
 genre = "Fiction"
+categories = ["children"]
 tags = ["classic", "children", "nature", "animals", "austrian"]
 language = 'en'
 author_bio = "Austrian writer and critic. His nature novel became one of the most beloved stories ever told."

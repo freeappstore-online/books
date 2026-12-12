@@ -2,6 +2,7 @@ title = "Madame Bovary"
 author = "Gustave Flaubert"
 year = 1857
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "french", "realism", "marriage", "tragedy"]
 language = 'en'
 author_bio = "French novelist. Pioneer of literary realism, famed for his search for the exact word."

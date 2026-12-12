@@ -26,9 +26,13 @@ WORDS_PER_MIN = 250
 
 # The app's genre filter: fixed keys, labelled in each language by the app's locale (books#54)
 GENRES = ("Fiction", "Non-Fiction", "Drama", "Poetry")
+# The catalogue's category buttons: fixed keys, labelled by the locale too (books#69). An edition whose
+# books list none shows no buttons.
+CATEGORIES = ("children", "adventure", "mystery", "fantasy", "horror", "romance", "humor", "history", "society",
+              "philosophy", "true-stories", "short-stories", "plays-poetry")
 REQUIRED = {"title": str, "author": str, "author_bio": str, "year": int, "genre": str, "tags": list,
             "language": str, "description": str, "excerpt": str, "look": dict, "source": dict}
-OPTIONAL = {"cover": dict, "narration_revision": str}
+OPTIONAL = {"categories": list, "cover": dict, "narration_revision": str}
 # fetch.py's split options (what each does: catalog/README.md)
 SPLIT_OPTIONS = {"heads", "heads_only", "toc", "start", "start_n", "end", "end_n", "drop", "first", "sub",
                  "nosub", "label", "titles", "level", "keep", "cut", "gloss", "strip", "verse"}
@@ -47,6 +51,8 @@ def _validate(slug: str, book: dict):
         bad(f"unknown key(s) {', '.join(sorted(unknown))}")
     if book["genre"] not in GENRES:
         bad(f"genre must be one of {', '.join(GENRES)}")
+    if any(c not in CATEGORIES for c in book.get("categories", [])):
+        bad(f"categories must be among {', '.join(CATEGORIES)}")
     if set(book["look"]) != {"gradient", "accent"}:
         bad("[look] needs exactly gradient and accent")
     if "narration_revision" in book and not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", book["narration_revision"]):
@@ -116,7 +122,8 @@ def app_data() -> list[dict]:
             chapters = json.load(f)["chapters"]
         words = sum(len(c["content"].split()) for c in chapters)
         out.append({"id": slug, "title": b["title"], "author": b["author"], "authorBio": b["author_bio"],
-                    "year": b["year"], "genre": b["genre"], "tags": b["tags"], "language": b["language"],
+                    "year": b["year"], "genre": b["genre"],
+                    **({"categories": b["categories"]} if b.get("categories") else {}), "tags": b["tags"], "language": b["language"],
                     "description": b["description"], "excerpt": b["excerpt"], "chapters": len(chapters),
                     "readMinutes": read_time(words), "coverGradient": b["look"]["gradient"],
                     "coverAccent": b["look"]["accent"], "contentPath": f"/catalog/{slug}.json",

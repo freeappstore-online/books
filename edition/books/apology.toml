@@ -2,6 +2,7 @@ title = "Apology"
 author = "Plato"
 year = -399
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "greek", "socrates", "trial", "classic"]
 language = 'en'
 author_bio = "Ancient Greek philosopher, student of Socrates, founder of the Academy in Athens."

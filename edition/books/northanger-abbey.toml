@@ -2,6 +2,7 @@ title = "Northanger Abbey"
 author = "Jane Austen"
 year = 1817
 genre = "Fiction"
+categories = ["horror", "romance"]
 tags = ["classic", "british", "romance", "satire", "gothic"]
 language = 'en'
 author_bio = "English novelist known for her wit, social commentary, and insight into the British landed gentry."

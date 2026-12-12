@@ -2,6 +2,7 @@ title = "Uncle Tom's Cabin"
 author = "Harriet Beecher Stowe"
 year = 1852
 genre = "Fiction"
+categories = ["history", "society"]
 tags = ["classic", "american", "social-justice", "historical", "slavery"]
 language = 'en'
 author_bio = "American author and abolitionist whose novel helped fuel the anti-slavery movement before the Civil War."

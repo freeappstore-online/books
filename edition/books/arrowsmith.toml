@@ -2,6 +2,7 @@ title = "Arrowsmith"
 author = "Sinclair Lewis"
 year = 1925
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "science", "medicine", "idealism"]
 language = 'en'
 author_bio = "American novelist. First American to win the Nobel Prize in Literature (1930)."

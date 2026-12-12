@@ -2,6 +2,7 @@ title = "The Red Badge of Courage"
 author = "Stephen Crane"
 year = 1895
 genre = "Fiction"
+categories = ["history"]
 tags = ["classic", "american", "war", "civil war", "coming-of-age"]
 language = 'en'
 author_bio = "American novelist, poet and war correspondent, an early master of realism."

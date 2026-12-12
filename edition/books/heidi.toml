@@ -2,6 +2,7 @@ title = "Heidi"
 author = "Johanna Spyri"
 year = 1881
 genre = "Fiction"
+categories = ["children"]
 tags = ["classic", "swiss", "children", "mountains", "friendship"]
 language = 'en'
 author_bio = "Swiss author of children's stories, best known for Heidi."

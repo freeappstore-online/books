@@ -2,6 +2,7 @@ title = "Moby Dick"
 author = "Herman Melville"
 year = 1851
 genre = "Fiction"
+categories = ["adventure"]
 tags = ["classic", "adventure", "american", "sea"]
 language = 'en'
 author_bio = "American novelist and poet, best known for his whaling novel that became a landmark of world literature."

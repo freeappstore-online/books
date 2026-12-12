@@ -2,6 +2,7 @@ title = "The Aeneid"
 author = "Virgil"
 year = -19
 genre = "Poetry"
+categories = ["plays-poetry"]
 tags = ["classic", "roman", "epic", "mythology", "war"]
 language = 'en'
 author_bio = "Roman poet of the Augustan age, author of the Eclogues, the Georgics and the Aeneid."

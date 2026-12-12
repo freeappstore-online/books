@@ -2,6 +2,7 @@ title = "Germinal"
 author = "Émile Zola"
 year = 1885
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "french", "naturalism", "labor", "social commentary"]
 language = 'en'
 author_bio = "French novelist and journalist. Leader of literary naturalism and defender of Alfred Dreyfus."

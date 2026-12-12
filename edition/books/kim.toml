@@ -2,6 +2,7 @@ title = "Kim"
 author = "Rudyard Kipling"
 year = 1901
 genre = "Fiction"
+categories = ["adventure"]
 tags = ["classic", "british", "india", "adventure", "spy"]
 language = 'en'
 author_bio = "English journalist, short-story writer, poet, and novelist, Nobel laureate in Literature."

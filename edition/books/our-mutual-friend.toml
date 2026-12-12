@@ -2,6 +2,7 @@ title = "Our Mutual Friend"
 author = "Charles Dickens"
 year = 1865
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "victorian", "money", "social commentary"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

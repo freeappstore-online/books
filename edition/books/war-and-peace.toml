@@ -2,6 +2,7 @@ title = "War and Peace"
 author = "Leo Tolstoy"
 year = 1869
 genre = "Fiction"
+categories = ["history"]
 tags = ["classic", "russian", "war", "napoleon", "family"]
 language = 'en'
 author_bio = "Russian novelist regarded as one of the greatest writers of all time. Master of realist fiction."

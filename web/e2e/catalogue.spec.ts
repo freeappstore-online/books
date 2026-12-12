@@ -52,3 +52,28 @@ test('a partly narrated book says how many chapters can be heard', async ({ cont
   await page.goto('/?audio=1')
   await expect(listed(page).first()).toContainText('Audiobook · 3/12 ch')
 })
+
+test('a category narrows the list, is in the URL, and survives going back (books#69)', async ({ page }) => {
+  await page.goto('/')
+  const all = await listed(page).count()
+  const categories = page.getByRole('group', { name: 'Categories' })
+  const kids = categories.getByRole('button', { name: 'Kids', exact: true })
+  await kids.click()
+  await expect(kids).toHaveAttribute('aria-pressed', 'true')
+  await expect(page).toHaveURL(/[?&]category=children/)
+  await expect(listed(page)).toHaveCount(4)
+  await expect(page.getByRole('heading', { name: '4 results', exact: true })).toBeVisible()
+
+  await listed(page).first().click()
+  await page.waitForSelector('article h2')
+  await page.goBack()
+  await expect(kids).toHaveAttribute('aria-pressed', 'true')
+  await expect(listed(page)).toHaveCount(4)
+
+  await categories.getByRole('button', { name: 'All', exact: true }).click()
+  await expect(page).not.toHaveURL(/category=/)
+  await expect(listed(page)).toHaveCount(all)
+  // Search knows the category names too
+  await page.getByLabel('Search books').fill('kids')
+  await expect(listed(page)).toHaveCount(4)
+})

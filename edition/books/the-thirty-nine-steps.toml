@@ -2,6 +2,7 @@ title = "The Thirty-Nine Steps"
 author = "John Buchan"
 year = 1915
 genre = "Fiction"
+categories = ["adventure", "mystery"]
 tags = ["thriller", "spy", "adventure", "british", "classic"]
 language = 'en'
 author_bio = "Scottish novelist, historian and Governor General of Canada, father of the modern spy thriller."

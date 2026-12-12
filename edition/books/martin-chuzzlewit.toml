@@ -2,6 +2,7 @@ title = "Martin Chuzzlewit"
 author = "Charles Dickens"
 year = 1844
 genre = "Fiction"
+categories = ["humor", "society"]
 tags = ["classic", "british", "victorian", "satire", "greed"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

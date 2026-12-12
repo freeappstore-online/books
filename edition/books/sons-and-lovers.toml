@@ -2,6 +2,7 @@ title = "Sons and Lovers"
 author = "D. H. Lawrence"
 year = 1913
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "modernist", "family", "class"]
 language = 'en'
 author_bio = "English novelist and poet. Explored human sexuality and emotional life in industrial England."

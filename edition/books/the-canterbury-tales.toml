@@ -2,6 +2,7 @@ title = "The Canterbury Tales"
 author = "Geoffrey Chaucer"
 year = 1400
 genre = "Fiction"
+categories = ["short-stories", "plays-poetry"]
 tags = ["classic", "british", "medieval", "poetry", "pilgrimage"]
 language = 'en'
 author_bio = "English poet. Called the father of English literature."

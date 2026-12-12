@@ -2,6 +2,7 @@ title = "A Midsummer Night's Dream"
 author = "William Shakespeare"
 year = 1596
 genre = "Drama"
+categories = ["fantasy", "humor", "plays-poetry"]
 tags = ["classic", "comedy", "british", "play", "fantasy"]
 language = 'en'
 author_bio = "English playwright and poet. The most famous writer in the English language."

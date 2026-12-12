@@ -2,6 +2,7 @@ title = "The Lost World"
 author = "Arthur Conan Doyle"
 year = 1912
 genre = "Fiction"
+categories = ["adventure", "fantasy"]
 tags = ["classic", "british", "adventure", "science fiction", "dinosaurs"]
 language = 'en'
 author_bio = "British writer and physician who created the legendary detective Sherlock Holmes."

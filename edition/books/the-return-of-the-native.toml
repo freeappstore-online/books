@@ -2,6 +2,7 @@ title = "The Return of the Native"
 author = "Thomas Hardy"
 year = 1878
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "british", "rural", "romance", "tragedy"]
 language = 'en'
 author_bio = "English novelist and poet. Known for his tragic vision of rural English life."

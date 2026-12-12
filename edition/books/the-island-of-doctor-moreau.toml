@@ -2,6 +2,7 @@ title = "The Island of Doctor Moreau"
 author = "H.G. Wells"
 year = 1896
 genre = "Fiction"
+categories = ["fantasy", "horror"]
 tags = ["classic", "british", "science fiction", "horror", "ethics"]
 language = 'en'
 author_bio = "English writer, the father of science fiction, who imagined alien invasions, time travel, and invisible men."

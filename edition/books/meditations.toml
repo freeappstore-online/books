@@ -2,6 +2,7 @@ title = "Meditations"
 author = "Marcus Aurelius"
 year = 180
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "stoicism", "self-help", "ancient", "wisdom"]
 language = 'en'
 author_bio = "Roman emperor and Stoic philosopher. His private journals became one of the greatest works of philosophy."

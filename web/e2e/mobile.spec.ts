@@ -4,7 +4,7 @@ import { test, expect, stubHuggingFace } from './fixtures'
 test.describe('small phone', () => {
   test.use({ viewport: { width: 320, height: 568 }, hasTouch: true })
 
-  for (const path of ['/', '/read/alice-in-wonderland/', '/library', '/settings']) {
+  for (const path of ['/', '/read/alice-in-wonderland/', '/favorites', '/recent', '/library', '/settings']) {
     test(`${path} fits the screen and its fields don't zoom on focus`, async ({ context, baseURL, page, browserName }) => {
       // Touch emulation (pointer: coarse) is the mobile projects' business
       test.skip(browserName === 'firefox')

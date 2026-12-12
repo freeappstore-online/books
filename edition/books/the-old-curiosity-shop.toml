@@ -2,6 +2,7 @@ title = "The Old Curiosity Shop"
 author = "Charles Dickens"
 year = 1841
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "victorian", "journey", "tragedy"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

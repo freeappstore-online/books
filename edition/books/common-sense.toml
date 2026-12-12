@@ -2,6 +2,7 @@ title = "Common Sense"
 author = "Thomas Paine"
 year = 1776
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["politics", "american", "revolution", "history", "classic"]
 language = 'en'
 author_bio = "English-born American political writer whose pamphlets inspired the American Revolution."

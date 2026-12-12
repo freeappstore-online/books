@@ -2,6 +2,7 @@ title = "The Phantom of the Opera"
 author = "Gaston Leroux"
 year = 1910
 genre = "Fiction"
+categories = ["mystery", "horror", "romance"]
 tags = ["classic", "gothic", "horror", "romance", "mystery"]
 language = 'en'
 author_bio = "French journalist and author of detective fiction and horror novels."

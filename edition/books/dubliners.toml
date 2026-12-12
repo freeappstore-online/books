@@ -2,6 +2,7 @@ title = "Dubliners"
 author = "James Joyce"
 year = 1914
 genre = "Fiction"
+categories = ["short-stories"]
 tags = ["classic", "irish", "short stories", "modernist", "dublin"]
 language = 'en'
 author_bio = "Irish novelist. One of the most influential modernist writers of the 20th century."

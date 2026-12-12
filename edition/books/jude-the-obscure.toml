@@ -2,6 +2,7 @@ title = "Jude the Obscure"
 author = "Thomas Hardy"
 year = 1895
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "tragedy", "victorian", "social"]
 language = 'en'
 author_bio = "English novelist and poet. Known for his tragic vision of rural English life."

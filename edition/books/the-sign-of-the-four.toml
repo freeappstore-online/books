@@ -2,6 +2,7 @@ title = "The Sign of the Four"
 author = "Arthur Conan Doyle"
 year = 1890
 genre = "Fiction"
+categories = ["mystery"]
 tags = ["mystery", "detective", "classic", "british", "sherlock holmes"]
 language = 'en'
 author_bio = "British writer and physician who created the legendary detective Sherlock Holmes."

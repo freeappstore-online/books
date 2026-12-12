@@ -2,6 +2,7 @@ title = "A Room with a View"
 author = "E.M. Forster"
 year = 1908
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "british", "romance", "travel", "social"]
 language = 'en'
 author_bio = "English novelist known for his examinations of class difference and hypocrisy in early 20th-century British society."

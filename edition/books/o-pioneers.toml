@@ -2,6 +2,7 @@ title = "O Pioneers!"
 author = "Willa Cather"
 year = 1913
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "frontier", "prairie", "family"]
 language = 'en'
 author_bio = "American novelist. Pulitzer Prize winner. Celebrated the spirit of the American frontier."

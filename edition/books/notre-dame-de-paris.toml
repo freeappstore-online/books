@@ -2,6 +2,7 @@ title = "Notre-Dame de Paris"
 author = "Victor Hugo"
 year = 1831
 genre = "Fiction"
+categories = ["history"]
 tags = ["classic", "french", "historical", "gothic", "tragedy"]
 language = 'en'
 author_bio = "French poet, novelist, and dramatist, one of the greatest writers of the 19th century."

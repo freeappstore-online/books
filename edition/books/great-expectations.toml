@@ -2,6 +2,7 @@ title = "Great Expectations"
 author = "Charles Dickens"
 year = 1861
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "coming of age", "social commentary"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

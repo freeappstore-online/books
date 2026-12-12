@@ -2,6 +2,7 @@ title = "The Monk"
 author = "Matthew Gregory Lewis"
 year = 1796
 genre = "Fiction"
+categories = ["horror"]
 tags = ["classic", "british", "gothic", "horror", "religion"]
 language = 'en'
 author_bio = "English novelist and dramatist, whose scandalous first novel made his name."

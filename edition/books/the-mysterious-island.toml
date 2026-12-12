@@ -2,6 +2,7 @@ title = "The Mysterious Island"
 author = "Jules Verne"
 year = 1875
 genre = "Fiction"
+categories = ["adventure", "fantasy"]
 tags = ["classic", "french", "adventure", "science fiction", "survival"]
 language = 'en'
 author_bio = "French novelist, the father of science fiction, pioneer of adventure and exploration literature."

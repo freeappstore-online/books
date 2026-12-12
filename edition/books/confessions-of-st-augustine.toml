@@ -2,6 +2,7 @@ title = "Confessions"
 author = "Augustine of Hippo"
 year = 400
 genre = "Non-Fiction"
+categories = ["philosophy", "true-stories"]
 tags = ["autobiography", "philosophy", "religion", "classic", "spirituality"]
 language = 'en'
 author_bio = "North African bishop and theologian, one of the most influential thinkers in Western Christianity."

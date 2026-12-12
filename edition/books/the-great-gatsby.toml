@@ -2,6 +2,7 @@ title = "The Great Gatsby"
 author = "F. Scott Fitzgerald"
 year = 1925
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "jazz age", "tragedy", "wealth"]
 language = 'en'
 author_bio = "American novelist and short story writer, widely regarded as one of the greatest American writers of the 20th century."

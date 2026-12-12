@@ -2,6 +2,7 @@ title = "Les Misérables"
 author = "Victor Hugo"
 year = 1862
 genre = "Fiction"
+categories = ["history", "society"]
 tags = ["classic", "historical", "french", "revolution", "social justice"]
 language = 'en'
 author_bio = "French poet, novelist, and dramatist, one of the greatest writers of the 19th century."

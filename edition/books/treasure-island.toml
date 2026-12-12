@@ -2,6 +2,7 @@ title = "Treasure Island"
 author = "Robert Louis Stevenson"
 year = 1883
 genre = "Fiction"
+categories = ["children", "adventure"]
 tags = ["adventure", "classic", "pirates", "children"]
 language = 'en'
 author_bio = "Scottish novelist and travel writer, master of adventure fiction."

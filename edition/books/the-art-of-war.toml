@@ -2,6 +2,7 @@ title = "The Art of War"
 author = "Sun Tzu"
 year = -500
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "strategy", "military", "leadership", "business"]
 language = 'en'
 author_bio = "Ancient Chinese military strategist and philosopher, traditionally credited as the author of this influential treatise."

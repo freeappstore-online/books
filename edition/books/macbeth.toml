@@ -2,6 +2,7 @@ title = "Macbeth"
 author = "William Shakespeare"
 year = 1606
 genre = "Drama"
+categories = ["plays-poetry"]
 tags = ["classic", "tragedy", "british", "play", "ambition"]
 language = 'en'
 author_bio = "English playwright and poet, widely regarded as the greatest writer in the English language."

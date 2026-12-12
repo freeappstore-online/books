@@ -2,6 +2,7 @@ title = "The Sun Also Rises"
 author = "Ernest Hemingway"
 year = 1926
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "modernist", "lost-generation", "paris"]
 language = 'en'
 author_bio = "American novelist and journalist. Nobel Prize in Literature 1954. Master of understated prose."

@@ -2,6 +2,7 @@ title = "The Red and the Black"
 author = "Stendhal"
 year = 1830
 genre = "Fiction"
+categories = ["romance", "society"]
 tags = ["classic", "french", "ambition", "romance", "social commentary"]
 language = 'en'
 author_bio = "French novelist, a pioneer of psychological realism, author of The Red and the Black and The Charterhouse of Parma."

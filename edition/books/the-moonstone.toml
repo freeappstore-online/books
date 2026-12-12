@@ -2,6 +2,7 @@ title = "The Moonstone"
 author = "Wilkie Collins"
 year = 1868
 genre = "Fiction"
+categories = ["mystery"]
 tags = ["mystery", "detective", "classic", "british", "victorian"]
 language = 'en'
 author_bio = "English novelist and playwright, a pioneer of the detective and sensation novel."

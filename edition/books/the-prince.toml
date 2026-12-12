@@ -2,6 +2,7 @@ title = "The Prince"
 author = "Niccolo Machiavelli"
 year = 1532
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "politics", "strategy", "leadership", "power"]
 language = 'en'
 author_bio = "Italian Renaissance diplomat and political philosopher whose name became synonymous with cunning statecraft."

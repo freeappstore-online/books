@@ -2,6 +2,7 @@ title = "The Adventures of Tom Sawyer"
 author = "Mark Twain"
 year = 1876
 genre = "Fiction"
+categories = ["children", "adventure", "humor"]
 tags = ["classic", "american", "adventure", "children", "humor"]
 language = 'en'
 author_bio = "American writer, humorist, and lecturer, the father of American literature."

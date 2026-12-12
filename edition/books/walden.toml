@@ -2,6 +2,7 @@ title = "Walden"
 author = "Henry David Thoreau"
 year = 1854
 genre = "Non-Fiction"
+categories = ["philosophy", "true-stories"]
 tags = ["philosophy", "nature", "american", "transcendentalism"]
 language = 'en'
 author_bio = "American essayist, poet, and philosopher, a leading voice in transcendentalism."

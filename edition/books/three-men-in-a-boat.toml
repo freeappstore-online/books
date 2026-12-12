@@ -2,6 +2,7 @@ title = "Three Men in a Boat"
 author = "Jerome K. Jerome"
 year = 1889
 genre = "Fiction"
+categories = ["humor"]
 tags = ["classic", "british", "humor", "travel", "friendship"]
 language = 'en'
 author_bio = "English humorist and playwright, best known for his comic travelogues."

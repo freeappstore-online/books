@@ -2,6 +2,7 @@ title = "Twelfth Night"
 author = "William Shakespeare"
 year = 1602
 genre = "Drama"
+categories = ["humor", "plays-poetry"]
 tags = ["classic", "comedy", "british", "play", "romance"]
 language = 'en'
 author_bio = "English playwright and poet. The most famous writer in the English language."

@@ -5,7 +5,6 @@ import { getNarrationTime } from './narration'
 import { preparedUrl, VOICE, type PreparedManifest } from './preparedAudio'
 
 const KEY = 'bp-reading-progress'
-const FINISHED_KEY = 'bp-finished'
 
 interface ReadingProgress {
   chapterIdx: number
@@ -35,39 +34,50 @@ export function saveProgress(slug: string, chapterIdx: number, totalChapters: nu
   writeLocal(KEY, JSON.stringify(all))
 }
 
-// ── Finished books: slug → when it was marked finished ──
-function loadFinished(): Record<string, number> {
-  const parsed = readLocalRecord<number>(FINISHED_KEY)
-  return Object.fromEntries(Object.entries(parsed).filter(([, n]) => typeof n === 'number' && Number.isFinite(n)))
+// ── Books marked by the reader: slug → when ──
+function markedBooks(key: string) {
+  const load = (): Record<string, number> => {
+    const parsed = readLocalRecord<number>(key)
+    return Object.fromEntries(Object.entries(parsed).filter(([, n]) => typeof n === 'number' && Number.isFinite(n)))
+  }
+  let marked = load()
+  const listeners = new Set<() => void>()
+  const emit = () => { for (const listener of listeners) listener() }
+
+  // Marked in another tab (or the installed app beside the browser)
+  if (typeof window !== 'undefined') {
+    window.addEventListener('storage', e => {
+      if (e.key !== key && e.key !== null) return
+      marked = load()
+      emit()
+    })
+  }
+
+  return {
+    /** Read-modify-write from storage, so a book marked in another tab isn't unmarked. */
+    set(slug: string, on: boolean) {
+      marked = load()
+      if (on) marked[slug] = Date.now()
+      else delete marked[slug]
+      writeLocal(key, JSON.stringify(marked))
+      emit()
+    },
+    /** The marked books, slug → when; re-renders when one is marked or unmarked. */
+    use: () => useSyncExternalStore(
+      listener => { listeners.add(listener); return () => { listeners.delete(listener) } },
+      () => marked,
+    ),
+  }
 }
 
-let finished = loadFinished()
-const finishedListeners = new Set<() => void>()
+export const { set: setFinished, use: useFinished } = markedBooks('bp-finished')
+export const { set: setFavorite, use: useFavorites } = markedBooks('bp-favorites')
 
-// Marked in another tab (or the installed app beside the browser)
-if (typeof window !== 'undefined') {
-  window.addEventListener('storage', e => {
-    if (e.key !== FINISHED_KEY && e.key !== null) return
-    finished = loadFinished()
-    for (const listener of finishedListeners) listener()
-  })
-}
-
-/** Read-modify-write from storage, so a book marked in another tab isn't unmarked. */
-export function setFinished(slug: string, done: boolean) {
-  finished = loadFinished()
-  if (done) finished[slug] = Date.now()
-  else delete finished[slug]
-  writeLocal(FINISHED_KEY, JSON.stringify(finished))
-  for (const listener of finishedListeners) listener()
-}
-
-/** Finished books, slug → when; re-renders when one is marked or unmarked. */
-export function useFinished(): Record<string, number> {
-  return useSyncExternalStore(
-    listener => { finishedListeners.add(listener); return () => { finishedListeners.delete(listener) } },
-    () => finished,
-  )
+/** Every book opened or listened to, finished ones too, latest first (books#70). */
+export function recentBooks(history: HistoryEntry[]): string[] {
+  const at = new Map(Object.entries(loadAll()).map(([slug, p]) => [slug, p.lastRead]))
+  for (const h of history) at.set(h.slug, Math.max(h.timestamp, at.get(h.slug) ?? 0))
+  return [...at].sort((a, b) => b[1] - a[1]).map(([slug]) => slug)
 }
 
 export interface BookProgress {

@@ -2,6 +2,7 @@ title = "The Iliad"
 author = "Homer"
 year = -750
 genre = "Fiction"
+categories = ["history", "plays-poetry"]
 tags = ["classic", "epic", "ancient", "war", "mythology"]
 language = 'en'
 author_bio = "Ancient Greek poet, traditionally the author of the two greatest epics of Western civilization."

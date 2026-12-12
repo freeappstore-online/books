@@ -2,6 +2,7 @@ title = "Winesburg, Ohio"
 author = "Sherwood Anderson"
 year = 1919
 genre = "Fiction"
+categories = ["short-stories"]
 tags = ["classic", "american", "short-stories", "small-town", "modernist"]
 language = 'en'
 author_bio = "American novelist and short story writer. Influenced Hemingway and Faulkner."

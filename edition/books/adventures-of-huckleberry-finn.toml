@@ -2,6 +2,7 @@ title = "Adventures of Huckleberry Finn"
 author = "Mark Twain"
 year = 1884
 genre = "Fiction"
+categories = ["adventure", "society"]
 tags = ["classic", "american", "adventure", "satire"]
 language = 'en'
 author_bio = "American writer, humorist, and lecturer, the father of American literature."

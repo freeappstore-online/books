@@ -2,6 +2,7 @@ title = "A Connecticut Yankee in King Arthur's Court"
 author = "Mark Twain"
 year = 1889
 genre = "Fiction"
+categories = ["fantasy", "humor"]
 tags = ["classic", "american", "satire", "fantasy", "time-travel"]
 language = 'en'
 author_bio = 'American writer and humorist. Called "the father of American literature."'

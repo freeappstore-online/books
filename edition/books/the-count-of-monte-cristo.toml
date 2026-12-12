@@ -2,6 +2,7 @@ title = "The Count of Monte Cristo"
 author = "Alexandre Dumas"
 year = 1844
 genre = "Fiction"
+categories = ["adventure"]
 tags = ["classic", "adventure", "revenge", "french"]
 language = 'en'
 author_bio = "French writer whose historical adventure novels made him one of the most widely read French authors."

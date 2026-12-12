@@ -2,6 +2,7 @@ title = "Utopia"
 author = "Thomas More"
 year = 1516
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "politics", "satire", "classic", "society"]
 language = 'en'
 author_bio = "English lawyer, statesman and humanist, Lord Chancellor to Henry VIII, executed for refusing to accept him as head of the Church."

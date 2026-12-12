@@ -2,6 +2,7 @@ title = "The Merchant of Venice"
 author = "William Shakespeare"
 year = 1600
 genre = "Drama"
+categories = ["plays-poetry"]
 tags = ["classic", "british", "play", "comedy", "legal"]
 language = 'en'
 author_bio = "English playwright and poet. The most famous writer in the English language."

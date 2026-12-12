@@ -2,6 +2,7 @@ title = "King Solomon's Mines"
 author = "H. Rider Haggard"
 year = 1885
 genre = "Fiction"
+categories = ["adventure"]
 tags = ["classic", "british", "adventure", "africa", "treasure"]
 language = 'en'
 author_bio = "English writer of adventure novels set in exotic locations, mostly Africa. Founder of the lost world genre."

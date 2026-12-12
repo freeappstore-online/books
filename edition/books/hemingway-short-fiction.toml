@@ -2,6 +2,7 @@ title = "Short Fiction"
 author = "Ernest Hemingway"
 year = 1927
 genre = "Fiction"
+categories = ["short-stories"]
 tags = ["classic", "american", "modernist", "short-stories", "war"]
 language = 'en'
 author_bio = "American novelist and journalist. Nobel Prize in Literature 1954."

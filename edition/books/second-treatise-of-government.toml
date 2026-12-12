@@ -2,6 +2,7 @@ title = "Second Treatise of Government"
 author = "John Locke"
 year = 1689
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "politics", "liberty", "government", "classic"]
 language = 'en'
 author_bio = "English philosopher and physician, known as the father of liberalism."

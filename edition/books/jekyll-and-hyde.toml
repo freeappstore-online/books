@@ -2,6 +2,7 @@ title = "The Strange Case of Dr Jekyll and Mr Hyde"
 author = "Robert Louis Stevenson"
 year = 1886
 genre = "Fiction"
+categories = ["horror"]
 tags = ["horror", "gothic", "classic", "victorian", "psychology"]
 language = 'en'
 author_bio = "Scottish novelist and travel writer, master of adventure fiction."

@@ -2,6 +2,7 @@ title = "Wuthering Heights"
 author = "Emily Brontë"
 year = 1847
 genre = "Fiction"
+categories = ["horror", "romance"]
 tags = ["classic", "gothic", "romance", "british", "tragedy"]
 language = 'en'
 author_bio = "English novelist and poet whose only novel became a classic of English literature."

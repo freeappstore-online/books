@@ -2,6 +2,7 @@ title = "Anna Karenina"
 author = "Leo Tolstoy"
 year = 1878
 genre = "Fiction"
+categories = ["romance", "society"]
 tags = ["classic", "russian", "romance", "tragedy", "realism"]
 language = 'en'
 author_bio = "Russian novelist regarded as one of the greatest writers of all time. Master of realist fiction."

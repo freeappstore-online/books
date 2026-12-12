@@ -2,6 +2,7 @@ title = "Middlemarch"
 author = "George Eliot"
 year = 1871
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "victorian", "social", "romance"]
 language = 'en'
 author_bio = "English novelist. One of the leading writers of the Victorian era."

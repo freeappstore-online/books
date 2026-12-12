@@ -2,6 +2,7 @@ title = "Howards End"
 author = "E.M. Forster"
 year = 1910
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "social", "class", "edwardian"]
 language = 'en'
 author_bio = "English novelist known for his examinations of class difference and hypocrisy."

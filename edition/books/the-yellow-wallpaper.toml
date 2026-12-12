@@ -2,6 +2,7 @@ title = "The Yellow Wallpaper"
 author = "Charlotte Perkins Gilman"
 year = 1892
 genre = "Fiction"
+categories = ["horror", "short-stories"]
 tags = ["classic", "american", "feminism", "psychological", "short story"]
 language = 'en'
 author_bio = "American writer and social reformer, a leading feminist voice of her time."

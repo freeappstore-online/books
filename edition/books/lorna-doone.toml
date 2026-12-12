@@ -2,6 +2,7 @@ title = "Lorna Doone"
 author = "R. D. Blackmore"
 year = 1869
 genre = "Fiction"
+categories = ["adventure", "romance"]
 tags = ["classic", "british", "romance", "adventure", "historical"]
 language = 'en'
 author_bio = "English novelist and market gardener, remembered for his romance of Exmoor."

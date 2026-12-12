@@ -2,6 +2,7 @@ title = "Cane"
 author = "Jean Toomer"
 year = 1923
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "harlem-renaissance", "poetry", "experimental"]
 language = 'en'
 author_bio = "American poet and novelist. A key figure of the Harlem Renaissance."

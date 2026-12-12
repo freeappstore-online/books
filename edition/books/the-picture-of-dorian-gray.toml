@@ -2,6 +2,7 @@ title = "The Picture of Dorian Gray"
 author = "Oscar Wilde"
 year = 1890
 genre = "Fiction"
+categories = ["horror"]
 tags = ["gothic", "philosophy", "classic", "victorian", "morality"]
 language = 'en'
 author_bio = "Irish poet and playwright, known for his wit, flamboyant style, and a single novel that scandalized Victorian society."

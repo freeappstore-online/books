@@ -6,4 +6,9 @@ import type { CatalogBook } from './book'
 export const CATALOG: CatalogBook[] = BOOKS
 
 export const GENRES = [...new Set(CATALOG.map(b => b.genre))].sort()
-export const ALL_TAGS = [...new Set(CATALOG.flatMap(b => b.tags))].sort()
+
+/** The category buttons, in the order shown: fixed keys (scripts/catalog/books.py) that have books here (books#69) */
+export const CATEGORIES = ([
+  'children', 'adventure', 'mystery', 'fantasy', 'horror', 'romance', 'humor', 'history', 'society',
+  'philosophy', 'true-stories', 'short-stories', 'plays-poetry',
+] as const).filter(c => CATALOG.some(b => b.categories?.includes(c)))

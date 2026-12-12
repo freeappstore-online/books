@@ -2,6 +2,7 @@ title = "Emma"
 author = "Jane Austen"
 year = 1815
 genre = "Fiction"
+categories = ["romance", "humor"]
 tags = ["classic", "romance", "british", "comedy"]
 language = 'en'
 author_bio = "English novelist known for her sharp social commentary and witty prose about the British landed gentry."

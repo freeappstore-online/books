@@ -2,6 +2,7 @@ title = "She"
 author = "H. Rider Haggard"
 year = 1887
 genre = "Fiction"
+categories = ["adventure", "fantasy"]
 tags = ["classic", "british", "adventure", "africa", "fantasy"]
 language = 'en'
 author_bio = "English writer of adventure novels set in exotic locations, mostly Africa. Founder of the lost world genre."

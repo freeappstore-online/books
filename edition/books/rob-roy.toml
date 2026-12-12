@@ -2,6 +2,7 @@ title = "Rob Roy"
 author = "Walter Scott"
 year = 1817
 genre = "Fiction"
+categories = ["adventure", "history"]
 tags = ["classic", "scottish", "historical", "adventure", "highlands"]
 language = 'en'
 author_bio = "Scottish novelist, poet, and historian. Pioneer of the historical novel."

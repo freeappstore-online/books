@@ -2,6 +2,7 @@ title = "The Pickwick Papers"
 author = "Charles Dickens"
 year = 1837
 genre = "Fiction"
+categories = ["humor"]
 tags = ["classic", "british", "humor", "victorian", "travel"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

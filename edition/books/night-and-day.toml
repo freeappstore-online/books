@@ -2,6 +2,7 @@ title = "Night and Day"
 author = "Virginia Woolf"
 year = 1919
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "british", "romance", "london", "social commentary"]
 language = 'en'
 author_bio = "English writer. Central figure of modernist literature and pioneer of stream-of-consciousness."

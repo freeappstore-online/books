@@ -9,6 +9,8 @@ export interface CatalogBook {
   year: number
   /** One of the fixed keys Fiction, Non-Fiction, Drama, Poetry; the locale has its label */
   genre: string
+  /** The category buttons it appears under (data/catalog.ts CATEGORIES); an edition may have none */
+  categories?: string[]
   tags: string[]
   /** BCP 47 language of the text, e.g. 'en' */
   language: string

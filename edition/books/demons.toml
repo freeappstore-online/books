@@ -2,6 +2,7 @@ title = "Demons"
 author = "Fyodor Dostoevsky"
 year = 1872
 genre = "Fiction"
+categories = ["philosophy"]
 tags = ["classic", "russian", "political", "philosophy", "psychological"]
 language = 'en'
 author_bio = "Russian novelist and philosopher, one of the greatest psychologists in world literature."

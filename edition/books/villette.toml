@@ -2,6 +2,7 @@ title = "Villette"
 author = "Charlotte Brontë"
 year = 1853
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "british", "psychological", "romance", "gothic"]
 language = 'en'
 author_bio = "English novelist whose passionate, complex heroines broke the mold of Victorian fiction."

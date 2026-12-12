@@ -2,6 +2,7 @@ title = "Agnes Grey"
 author = "Anne Brontë"
 year = 1847
 genre = "Fiction"
+categories = ["romance", "society"]
 tags = ["classic", "british", "governess", "romance", "social commentary"]
 language = 'en'
 author_bio = "English novelist and poet, the youngest of the Brontë sisters, author of Agnes Grey and The Tenant of Wildfell Hall."

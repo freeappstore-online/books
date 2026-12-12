@@ -2,6 +2,7 @@ title = "Carmilla"
 author = "Joseph Sheridan Le Fanu"
 year = 1872
 genre = "Fiction"
+categories = ["horror"]
 tags = ["classic", "gothic", "horror", "vampire", "novella"]
 language = 'en'
 author_bio = "Irish writer of mystery and ghost stories, a leading figure of Victorian Gothic fiction."

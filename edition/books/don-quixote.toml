@@ -2,6 +2,7 @@ title = "Don Quixote"
 author = "Miguel de Cervantes"
 year = 1605
 genre = "Fiction"
+categories = ["adventure", "humor"]
 tags = ["classic", "comedy", "adventure", "spanish"]
 language = 'en'
 author_bio = "Spanish novelist, poet, and playwright, author of the first modern novel."

@@ -2,6 +2,7 @@ title = "Far from the Madding Crowd"
 author = "Thomas Hardy"
 year = 1874
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "british", "romance", "rural", "victorian"]
 language = 'en'
 author_bio = "English novelist and poet. Known for his tragic vision of rural English life."

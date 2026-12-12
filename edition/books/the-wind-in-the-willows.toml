@@ -2,6 +2,7 @@ title = "The Wind in the Willows"
 author = "Kenneth Grahame"
 year = 1908
 genre = "Fiction"
+categories = ["children"]
 tags = ["classic", "british", "children", "nature", "adventure"]
 language = 'en'
 author_bio = "Scottish author best known for this beloved children's classic about riverbank animals."

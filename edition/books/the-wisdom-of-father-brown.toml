@@ -2,6 +2,7 @@ title = "The Wisdom of Father Brown"
 author = "G. K. Chesterton"
 year = 1914
 genre = "Fiction"
+categories = ["mystery", "short-stories"]
 tags = ["mystery", "detective", "classic", "british", "short stories"]
 language = 'en'
 author_bio = "English writer, philosopher, and literary critic. Known for wit and paradox."

@@ -2,6 +2,7 @@ title = "The Mysteries of Udolpho"
 author = "Ann Radcliffe"
 year = 1794
 genre = "Fiction"
+categories = ["horror", "romance"]
 tags = ["classic", "british", "gothic", "romance", "mystery"]
 language = 'en'
 author_bio = "English novelist, the most popular writer of Gothic romance of her day."

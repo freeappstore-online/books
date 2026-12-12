@@ -2,6 +2,7 @@ title = "Civil Disobedience"
 author = "Henry David Thoreau"
 year = 1849
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "politics", "american", "essay", "classic"]
 language = 'en'
 author_bio = "American essayist, poet, and philosopher, a leading voice in transcendentalism."

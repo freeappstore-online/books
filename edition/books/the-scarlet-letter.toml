@@ -2,6 +2,7 @@ title = "The Scarlet Letter"
 author = "Nathaniel Hawthorne"
 year = 1850
 genre = "Fiction"
+categories = ["history", "society"]
 tags = ["classic", "american", "puritan", "morality"]
 language = 'en'
 author_bio = "American novelist and short story writer, a central figure of American Romanticism."

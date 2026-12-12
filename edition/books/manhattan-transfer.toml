@@ -2,6 +2,7 @@ title = "Manhattan Transfer"
 author = "John Dos Passos"
 year = 1925
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "modernist", "urban", "new-york"]
 language = 'en'
 author_bio = "American novelist known for his experimental modernist trilogy U.S.A."

@@ -2,6 +2,7 @@ title = "Doctor Faustus"
 author = "Christopher Marlowe"
 year = 1604
 genre = "Drama"
+categories = ["plays-poetry"]
 tags = ["classic", "british", "tragedy", "devil", "elizabethan"]
 language = 'en'
 author_bio = "English playwright and poet of the Elizabethan era, Shakespeare's great forerunner."

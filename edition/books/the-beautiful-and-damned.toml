@@ -2,6 +2,7 @@ title = "The Beautiful and Damned"
 author = "F. Scott Fitzgerald"
 year = 1922
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "jazz age", "marriage", "decadence"]
 language = 'en'
 author_bio = "American novelist and short story writer, widely regarded as one of the greatest American writers of the 20th century."

@@ -2,6 +2,7 @@ title = "Tess of the d'Urbervilles"
 author = "Thomas Hardy"
 year = 1891
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "tragedy", "victorian", "rural"]
 language = 'en'
 author_bio = "English novelist and poet. Known for his tragic vision of rural English life."

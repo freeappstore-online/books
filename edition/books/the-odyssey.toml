@@ -2,6 +2,7 @@ title = "The Odyssey"
 author = "Homer"
 year = -700
 genre = "Fiction"
+categories = ["adventure", "plays-poetry"]
 tags = ["classic", "epic", "ancient", "adventure", "mythology"]
 language = 'en'
 author_bio = "Ancient Greek poet, traditionally the author of the two greatest epics of Western civilization."

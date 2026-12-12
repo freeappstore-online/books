@@ -2,6 +2,7 @@ title = "Cranford"
 author = "Elizabeth Gaskell"
 year = 1853
 genre = "Fiction"
+categories = ["humor", "society"]
 tags = ["classic", "british", "victorian", "social", "comedy"]
 language = 'en'
 author_bio = "English novelist and biographer of Charlotte Bronte. Chronicled Victorian industrial life."

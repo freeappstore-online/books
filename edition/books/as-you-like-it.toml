@@ -2,6 +2,7 @@ title = "As You Like It"
 author = "William Shakespeare"
 year = 1599
 genre = "Drama"
+categories = ["humor", "plays-poetry"]
 tags = ["classic", "comedy", "british", "play", "romance"]
 language = 'en'
 author_bio = "English playwright and poet, widely regarded as the greatest writer in the English language."

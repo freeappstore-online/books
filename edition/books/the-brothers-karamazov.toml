@@ -2,6 +2,7 @@ title = "The Brothers Karamazov"
 author = "Fyodor Dostoevsky"
 year = 1880
 genre = "Fiction"
+categories = ["society", "philosophy"]
 tags = ["classic", "russian", "philosophy", "family", "crime"]
 language = 'en'
 author_bio = "Russian novelist and philosopher. Explored human psychology, morality, and faith in his works."

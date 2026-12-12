@@ -2,6 +2,7 @@ title = "The Legend of Sleepy Hollow"
 author = "Washington Irving"
 year = 1820
 genre = "Fiction"
+categories = ["horror", "short-stories"]
 tags = ["classic", "american", "ghost story", "folklore", "short story"]
 language = 'en'
 author_bio = "American writer and diplomat, one of the first American authors to win fame in Europe."

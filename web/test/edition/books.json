@@ -6,6 +6,9 @@
     "authorBio": "English novelist and social critic, the greatest of the Victorian era.",
     "year": 1843,
     "genre": "Fiction",
+    "categories": [
+      "children"
+    ],
     "tags": [
       "classic",
       "christmas",
@@ -28,6 +31,10 @@
     "authorBio": "American writer and humorist. Called \"the father of American literature.\"",
     "year": 1889,
     "genre": "Fiction",
+    "categories": [
+      "fantasy",
+      "humor"
+    ],
     "tags": [
       "classic",
       "american",
@@ -51,6 +58,9 @@
     "authorBio": "British-American novelist and playwright. Best known for her children\\",
     "year": 1905,
     "genre": "Fiction",
+    "categories": [
+      "children"
+    ],
     "tags": [
       "classic",
       "children",
@@ -74,6 +84,10 @@
     "authorBio": "English writer, mathematician, and photographer. Known for his wordplay and imaginative fiction.",
     "year": 1865,
     "genre": "Fiction",
+    "categories": [
+      "children",
+      "fantasy"
+    ],
     "tags": [
       "fantasy",
       "classic",
@@ -96,6 +110,9 @@
     "authorBio": "American novelist. Nobel Prize in Literature 1949. Master of experimental narrative and the American South.",
     "year": 1930,
     "genre": "Fiction",
+    "categories": [
+      "society"
+    ],
     "tags": [
       "classic",
       "american",
@@ -120,6 +137,9 @@
     "authorBio": "Irish author who created the most iconic vampire in literary history, drawing on folklore and Gothic traditions.",
     "year": 1897,
     "genre": "Fiction",
+    "categories": [
+      "horror"
+    ],
     "tags": [
       "horror",
       "gothic",
@@ -143,6 +163,10 @@
     "authorBio": "French poet, novelist, and dramatist, one of the greatest writers of the 19th century.",
     "year": 1862,
     "genre": "Fiction",
+    "categories": [
+      "history",
+      "society"
+    ],
     "tags": [
       "classic",
       "historical",
@@ -166,6 +190,9 @@
     "authorBio": "American novelist known for his experimental modernist trilogy U.S.A.",
     "year": 1925,
     "genre": "Fiction",
+    "categories": [
+      "society"
+    ],
     "tags": [
       "classic",
       "american",
@@ -189,6 +216,9 @@
     "authorBio": "American social reformer, abolitionist, and statesman. Born into slavery, became a national leader.",
     "year": 1845,
     "genre": "Non-Fiction",
+    "categories": [
+      "true-stories"
+    ],
     "tags": [
       "classic",
       "american",
@@ -212,6 +242,9 @@
     "authorBio": "English poet and polemicist, author of Paradise Lost.",
     "year": 1667,
     "genre": "Poetry",
+    "categories": [
+      "plays-poetry"
+    ],
     "tags": [
       "classic",
       "british",
@@ -235,6 +268,9 @@
     "authorBio": "English novelist known for her sharp social commentary and witty prose about the British landed gentry.",
     "year": 1813,
     "genre": "Fiction",
+    "categories": [
+      "romance"
+    ],
     "tags": [
       "romance",
       "classic",
@@ -257,6 +293,10 @@
     "authorBio": "English writer of adventure novels set in exotic locations, mostly Africa. Founder of the lost world genre.",
     "year": 1887,
     "genre": "Fiction",
+    "categories": [
+      "adventure",
+      "fantasy"
+    ],
     "tags": [
       "classic",
       "british",
@@ -280,6 +320,9 @@
     "authorBio": "Scottish author best known for this beloved children's classic about riverbank animals.",
     "year": 1908,
     "genre": "Fiction",
+    "categories": [
+      "children"
+    ],
     "tags": [
       "classic",
       "british",

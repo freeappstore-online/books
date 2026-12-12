@@ -2,6 +2,7 @@ title = "Scaramouche"
 author = "Rafael Sabatini"
 year = 1921
 genre = "Fiction"
+categories = ["adventure", "history"]
 tags = ["adventure", "historical", "french revolution", "swashbuckler", "revenge"]
 language = 'en'
 author_bio = "Italian-British writer of swashbuckling historical romances."

@@ -2,6 +2,7 @@ title = "The Prisoner of Zenda"
 author = "Anthony Hope"
 year = 1894
 genre = "Fiction"
+categories = ["adventure", "romance"]
 tags = ["classic", "british", "adventure", "romance", "intrigue"]
 language = 'en'
 author_bio = "English novelist and playwright, creator of the imaginary kingdom of Ruritania."

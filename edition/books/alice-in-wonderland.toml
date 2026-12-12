@@ -2,6 +2,7 @@ title = "Alice's Adventures in Wonderland"
 author = "Lewis Carroll"
 year = 1865
 genre = "Fiction"
+categories = ["children", "fantasy"]
 tags = ["fantasy", "classic", "children", "adventure"]
 language = 'en'
 author_bio = "English writer, mathematician, and photographer. Known for his wordplay and imaginative fiction."

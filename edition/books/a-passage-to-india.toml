@@ -2,6 +2,7 @@ title = "A Passage to India"
 author = "E.M. Forster"
 year = 1924
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "colonial", "india", "social"]
 language = 'en'
 author_bio = "English novelist known for his examinations of class difference and hypocrisy."

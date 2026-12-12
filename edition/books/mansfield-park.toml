@@ -2,6 +2,7 @@ title = "Mansfield Park"
 author = "Jane Austen"
 year = 1814
 genre = "Fiction"
+categories = ["romance", "society"]
 tags = ["classic", "british", "romance", "morality", "social"]
 language = 'en'
 author_bio = "English novelist known for her wit, social commentary, and insight into the British landed gentry."

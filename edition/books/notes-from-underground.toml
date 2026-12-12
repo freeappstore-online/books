@@ -2,6 +2,7 @@ title = "Notes from Underground"
 author = "Fyodor Dostoevsky"
 year = 1864
 genre = "Fiction"
+categories = ["philosophy"]
 tags = ["classic", "russian", "philosophy", "psychological", "existential"]
 language = 'en'
 author_bio = "Russian novelist and philosopher. Explored human psychology, morality, and faith."

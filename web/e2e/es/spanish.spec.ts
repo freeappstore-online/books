@@ -122,6 +122,14 @@ test('an edition in Spanish shows no English, and axe finds nothing', async ({ p
   await expect(page.getByText('✓ Guardado sin conexión')).toBeVisible()
   await check('libro guardado')
 
+  // Favorites, empty and not, and Recent
+  await page.goto('/favorites')
+  await expect(page.getByText('Toca el corazón de un libro')).toBeVisible()
+  await check('favoritos vacíos')
+  await page.goto('/recent')
+  await page.getByRole('button', { name: /^Favorito: / }).first().click()
+  await check('recientes')
+
   // My books and Settings
   await page.goto('/library')
   await expect(page.getByRole('heading', { name: 'Guardados en este dispositivo' })).toBeVisible()

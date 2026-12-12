@@ -2,6 +2,7 @@ title = "Nicholas Nickleby"
 author = "Charles Dickens"
 year = 1839
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "victorian", "family", "adventure"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

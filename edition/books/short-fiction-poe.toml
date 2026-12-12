@@ -2,6 +2,7 @@ title = "Short Fiction"
 author = "Edgar Allan Poe"
 year = 1845
 genre = "Fiction"
+categories = ["horror", "short-stories"]
 tags = ["classic", "american", "horror", "mystery", "gothic", "short-stories"]
 language = 'en'
 author_bio = "American writer. Inventor of the detective story and master of horror and the macabre."

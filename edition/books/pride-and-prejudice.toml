@@ -2,6 +2,7 @@ title = "Pride and Prejudice"
 author = "Jane Austen"
 year = 1813
 genre = "Fiction"
+categories = ["romance"]
 tags = ["romance", "classic", "social commentary", "british"]
 language = 'en'
 author_bio = "English novelist known for her sharp social commentary and witty prose about the British landed gentry."

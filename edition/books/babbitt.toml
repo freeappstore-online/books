@@ -2,6 +2,7 @@ title = "Babbitt"
 author = "Sinclair Lewis"
 year = 1922
 genre = "Fiction"
+categories = ["humor", "society"]
 tags = ["classic", "american", "satire", "social", "conformity"]
 language = 'en'
 author_bio = "American novelist. First American to win the Nobel Prize in Literature (1930)."

@@ -2,6 +2,7 @@ title = "From the Earth to the Moon"
 author = "Jules Verne"
 year = 1865
 genre = "Fiction"
+categories = ["adventure", "fantasy"]
 tags = ["classic", "french", "science fiction", "space", "adventure"]
 language = 'en'
 author_bio = "French novelist, the father of science fiction, pioneer of adventure and exploration literature."

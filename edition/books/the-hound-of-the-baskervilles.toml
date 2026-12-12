@@ -2,6 +2,7 @@ title = "The Hound of the Baskervilles"
 author = "Arthur Conan Doyle"
 year = 1902
 genre = "Fiction"
+categories = ["mystery"]
 tags = ["mystery", "detective", "classic", "horror", "british"]
 language = 'en'
 author_bio = "British writer and physician who created the legendary detective Sherlock Holmes."

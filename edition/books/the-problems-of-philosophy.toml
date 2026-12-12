@@ -2,6 +2,7 @@ title = "The Problems of Philosophy"
 author = "Bertrand Russell"
 year = 1912
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "knowledge", "logic", "introduction", "classic"]
 language = 'en'
 author_bio = "British philosopher, logician and Nobel laureate, a founder of analytic philosophy."

@@ -2,6 +2,7 @@ title = "The Innocents Abroad"
 author = "Mark Twain"
 year = 1869
 genre = "Non-Fiction"
+categories = ["humor", "true-stories"]
 tags = ["travel", "humor", "american", "europe", "holy land"]
 language = 'en'
 author_bio = "American writer, humorist, and lecturer, the father of American literature."

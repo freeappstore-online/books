@@ -2,6 +2,7 @@ title = "A Christmas Carol"
 author = "Charles Dickens"
 year = 1843
 genre = "Fiction"
+categories = ["children"]
 tags = ["classic", "christmas", "british", "ghost story"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

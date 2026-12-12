@@ -2,6 +2,7 @@ title = "The Call of Cthulhu"
 author = "H. P. Lovecraft"
 year = 1928
 genre = "Fiction"
+categories = ["horror", "short-stories"]
 tags = ["horror", "weird fiction", "cosmic horror", "short story", "classic"]
 language = 'en'
 author_bio = "American writer of weird fiction whose cosmic horror has influenced generations of writers."

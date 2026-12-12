@@ -2,6 +2,7 @@ title = "Gulliver's Travels"
 author = "Jonathan Swift"
 year = 1726
 genre = "Fiction"
+categories = ["adventure", "fantasy", "humor"]
 tags = ["classic", "satire", "adventure", "fantasy", "political"]
 language = 'en'
 author_bio = "Anglo-Irish satirist and essayist. Dean of St Patrick's Cathedral, Dublin."

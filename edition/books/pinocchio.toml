@@ -2,6 +2,7 @@ title = "The Adventures of Pinocchio"
 author = "Carlo Collodi"
 year = 1883
 genre = "Fiction"
+categories = ["children", "fantasy"]
 tags = ["classic", "italian", "children", "fairy tale", "adventure"]
 language = 'en'
 author_bio = "Italian author and journalist, creator of Pinocchio."

@@ -2,6 +2,7 @@ title = "Barnaby Rudge"
 author = "Charles Dickens"
 year = 1841
 genre = "Fiction"
+categories = ["mystery", "history"]
 tags = ["classic", "british", "historical", "riots", "mystery"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

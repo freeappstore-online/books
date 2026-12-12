@@ -2,6 +2,7 @@ title = "Songs of Innocence and of Experience"
 author = "William Blake"
 year = 1794
 genre = "Poetry"
+categories = ["plays-poetry"]
 tags = ["classic", "british", "romantic", "lyric", "childhood"]
 language = 'en'
 author_bio = "English poet, painter and printmaker, a visionary of the Romantic age."

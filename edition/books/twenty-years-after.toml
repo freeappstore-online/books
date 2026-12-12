@@ -2,6 +2,7 @@ title = "Twenty Years After"
 author = "Alexandre Dumas"
 year = 1845
 genre = "Fiction"
+categories = ["adventure", "history"]
 tags = ["classic", "adventure", "historical", "french", "swashbuckler"]
 language = 'en'
 author_bio = "French writer whose works have been translated into nearly 100 languages."

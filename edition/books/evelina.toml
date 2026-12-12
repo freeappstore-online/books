@@ -2,6 +2,7 @@ title = "Evelina"
 author = "Fanny Burney"
 year = 1778
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "british", "romance", "letters", "society"]
 language = 'en'
 author_bio = "English novelist and diarist whose novels of manners influenced Jane Austen."

@@ -2,6 +2,7 @@ title = "Candide"
 author = "Voltaire"
 year = 1759
 genre = "Fiction"
+categories = ["humor", "philosophy"]
 tags = ["classic", "french", "satire", "philosophy", "adventure"]
 language = 'en'
 author_bio = "French Enlightenment writer and philosopher. Champion of civil liberties."

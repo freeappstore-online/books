@@ -20,6 +20,7 @@ import { loadHistory } from '../hooks/audioStorage'
 import { getSkipPreface, useReaderFontSize } from '../hooks/usePreferences'
 import { bookStart } from '../hooks/bookStart'
 import { readLocal, writeLocal } from '../hooks/localStorage'
+import { FavoriteButton } from '../components/FavoriteButton'
 import { TextSizeControls } from '../components/TextSizeControls'
 import { saveProgress, getProgress, setFinished, useFinished } from '../hooks/useReadingProgress'
 import { TimeLeft } from '../components/TimeLeft'
@@ -476,6 +477,7 @@ function BookReader({ slug }: { slug: string | undefined }) {
               <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2" /><circle cx="12" cy="12" r="2" /><circle cx="19" cy="12" r="2" /></svg>
             </button>
             <div id="reader-more" className={`${moreOpen ? 'flex' : 'hidden'} sm:contents order-last basis-full items-center justify-end gap-2`}>
+              <FavoriteButton book={catalogBook} className="min-h-10 min-w-10 rounded-lg border border-border" />
               <SaveOfflineButton slug={slug || ''} />
               {/* Not positioned: the panel hangs from the header's right edge, on screen on phones too */}
               <div>

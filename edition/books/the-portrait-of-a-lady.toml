@@ -2,6 +2,7 @@ title = "The Portrait of a Lady"
 author = "Henry James"
 year = 1881
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "psychological", "marriage", "europe"]
 language = 'en'
 author_bio = "American-British novelist. Master of psychological fiction and the literary novella."

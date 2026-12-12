@@ -2,6 +2,7 @@ title = "The Turn of the Screw"
 author = "Henry James"
 year = 1898
 genre = "Fiction"
+categories = ["horror"]
 tags = ["classic", "gothic", "horror", "psychological", "british"]
 language = 'en'
 author_bio = "American-British novelist. Master of psychological fiction and the literary novella."

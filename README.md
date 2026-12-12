@@ -12,6 +12,13 @@ pnpm install
 pnpm dev
 ```
 
+## Finding books
+
+The catalogue's category buttons (Kids, Adventure, Mystery & crime…) come from each book's `categories`
+([adding books](docs/adding-books.md)); the smaller topics below them are the most common tags in the
+chosen category. **Favorites** holds the books marked with the heart, **Recent** every book opened or
+played, latest first. Both are kept on the device.
+
 ## Playback settings
 
 **Settings → Listening → Speed** has a slider from 0.5× to 3× in 0.05× steps, with the current speed shown above it. Tap the speed

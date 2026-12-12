@@ -2,6 +2,7 @@ title = "Just So Stories"
 author = "Rudyard Kipling"
 year = 1902
 genre = "Fiction"
+categories = ["children", "short-stories"]
 tags = ["classic", "children", "animals", "fables", "british"]
 language = 'en'
 author_bio = "English journalist, short-story writer, poet, and novelist, Nobel laureate in Literature."

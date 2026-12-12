@@ -2,6 +2,7 @@ title = "The King in Yellow"
 author = "Robert W. Chambers"
 year = 1895
 genre = "Fiction"
+categories = ["horror", "short-stories"]
 tags = ["classic", "horror", "weird-fiction", "american", "short-stories"]
 language = 'en'
 author_bio = "American artist and writer of weird fiction. Influenced H.P. Lovecraft and modern horror."

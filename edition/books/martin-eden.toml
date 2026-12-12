@@ -2,6 +2,7 @@ title = "Martin Eden"
 author = "Jack London"
 year = 1909
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "writing", "class", "ambition"]
 language = 'en'
 author_bio = "American novelist and journalist, pioneer of commercial fiction and an innovator in science fiction."

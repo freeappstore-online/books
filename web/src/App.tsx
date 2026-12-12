@@ -3,6 +3,7 @@ import { CatalogPage } from './pages/CatalogPage'
 import { ReaderPage } from './pages/ReaderPage'
 import { SettingsPage } from './pages/SettingsPage'
 import { LibraryPage } from './pages/LibraryPage'
+import { FavoritesPage, RecentPage } from './pages/ShelfPages'
 import { AudioPlayer } from './components/AudioPlayer'
 import { KeyboardShortcuts } from './components/KeyboardShortcuts'
 import { UpdateToast } from './components/UpdateToast'
@@ -14,6 +15,8 @@ export function App() {
       <Routes>
         <Route path="/" element={<CatalogPage />} />
         <Route path="/read/:slug" element={<ReaderPage />} />
+        <Route path="/favorites" element={<FavoritesPage />} />
+        <Route path="/recent" element={<RecentPage />} />
         <Route path="/library" element={<LibraryPage />} />
         <Route path="/settings" element={<SettingsPage />} />
 

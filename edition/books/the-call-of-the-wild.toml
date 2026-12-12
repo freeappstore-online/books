@@ -2,6 +2,7 @@ title = "The Call of the Wild"
 author = "Jack London"
 year = 1903
 genre = "Fiction"
+categories = ["adventure"]
 tags = ["adventure", "classic", "american", "nature", "animals"]
 language = 'en'
 author_bio = "American novelist and journalist, pioneer of commercial fiction and an innovator in science fiction."

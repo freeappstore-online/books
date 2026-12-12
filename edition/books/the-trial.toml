@@ -2,6 +2,7 @@ title = "The Trial"
 author = "Franz Kafka"
 year = 1925
 genre = "Fiction"
+categories = ["philosophy"]
 tags = ["classic", "modernist", "absurd", "existentialism", "bureaucracy"]
 language = 'en'
 author_bio = "Bohemian novelist whose surreal, existential works became synonymous with the absurd and alienating modern condition."

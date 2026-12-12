@@ -2,6 +2,7 @@ title = "Poetry"
 author = "Edgar Allan Poe"
 year = 1845
 genre = "Poetry"
+categories = ["plays-poetry"]
 tags = ["classic", "american", "poetry", "gothic", "dark"]
 language = 'en'
 author_bio = "American writer. Inventor of the detective story and master of horror and the macabre."

@@ -2,6 +2,7 @@ title = "Leaves of Grass"
 author = "Walt Whitman"
 year = 1855
 genre = "Poetry"
+categories = ["plays-poetry"]
 tags = ["classic", "american", "poetry", "nature", "democracy"]
 language = 'en'
 author_bio = "American poet and essayist. Called the father of free verse."

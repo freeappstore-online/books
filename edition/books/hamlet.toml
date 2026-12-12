@@ -2,6 +2,7 @@ title = "Hamlet"
 author = "William Shakespeare"
 year = 1603
 genre = "Drama"
+categories = ["plays-poetry"]
 tags = ["classic", "tragedy", "british", "play", "revenge"]
 language = 'en'
 author_bio = "English playwright and poet. The most famous writer in the English language."

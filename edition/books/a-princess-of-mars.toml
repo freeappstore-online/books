@@ -2,6 +2,7 @@ title = "A Princess of Mars"
 author = "Edgar Rice Burroughs"
 year = 1912
 genre = "Fiction"
+categories = ["adventure", "fantasy"]
 tags = ["science fiction", "adventure", "mars", "romance", "pulp"]
 language = 'en'
 author_bio = "American writer, creator of Tarzan and the Barsoom series of planetary romances."

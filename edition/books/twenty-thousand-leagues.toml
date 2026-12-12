@@ -2,6 +2,7 @@ title = "Twenty Thousand Leagues Under the Seas"
 author = "Jules Verne"
 year = 1870
 genre = "Fiction"
+categories = ["adventure", "fantasy"]
 tags = ["science fiction", "adventure", "classic", "sea"]
 language = 'en'
 author_bio = "French novelist, the father of science fiction, pioneer of adventure and exploration literature."

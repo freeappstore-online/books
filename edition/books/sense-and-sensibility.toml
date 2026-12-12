@@ -2,6 +2,7 @@ title = "Sense and Sensibility"
 author = "Jane Austen"
 year = 1811
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "romance", "british", "social commentary"]
 language = 'en'
 author_bio = "English novelist known for her sharp social commentary and witty prose about the British landed gentry."

@@ -2,6 +2,7 @@ title = "On Liberty"
 author = "John Stuart Mill"
 year = 1859
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "politics", "freedom", "ethics", "classic"]
 language = 'en'
 author_bio = "English philosopher and economist, the most influential liberal thinker of the nineteenth century."

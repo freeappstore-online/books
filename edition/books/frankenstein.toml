@@ -2,6 +2,7 @@ title = "Frankenstein"
 author = "Mary Shelley"
 year = 1818
 genre = "Fiction"
+categories = ["fantasy", "horror"]
 tags = ["horror", "science fiction", "classic", "gothic", "philosophy"]
 language = 'en'
 author_bio = "English novelist who wrote the first true science fiction novel at age 18, exploring the consequences of creation."

@@ -2,6 +2,7 @@ title = "Anne of Avonlea"
 author = "L. M. Montgomery"
 year = 1909
 genre = "Fiction"
+categories = ["children"]
 tags = ["classic", "canadian", "coming-of-age", "school", "children"]
 language = 'en'
 author_bio = "Canadian author best known for creating the beloved red-haired orphan Anne Shirley."

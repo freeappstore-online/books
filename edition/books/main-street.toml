@@ -2,6 +2,7 @@ title = "Main Street"
 author = "Sinclair Lewis"
 year = 1920
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "satire", "small-town", "social"]
 language = 'en'
 author_bio = "American novelist. First American to win the Nobel Prize in Literature (1930)."

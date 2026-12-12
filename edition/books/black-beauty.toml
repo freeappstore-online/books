@@ -2,6 +2,7 @@ title = "Black Beauty"
 author = "Anna Sewell"
 year = 1877
 genre = "Fiction"
+categories = ["children"]
 tags = ["classic", "british", "animals", "horses", "children"]
 language = 'en'
 author_bio = "English novelist whose only book, written in her last years, changed how people treated horses."

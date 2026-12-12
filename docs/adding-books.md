@@ -46,6 +46,7 @@ title = "North and South"
 author = "Elizabeth Gaskell"
 year = 1855
 genre = "Fiction"
+categories = ["romance", "society"]
 tags = ["classic", "romance", "british", "social commentary"]
 language = "en"
 author_bio = "…"
@@ -62,6 +63,10 @@ gutenberg = 4276
 
 - `genre`: one of the existing values (`Fiction`, `Non-Fiction`, `Drama`, `Poetry`). The genre filter
   is built from whatever values appear, so a new value adds a new option to it.
+- `categories`: the catalogue's category buttons the book appears under, one or more of `children` (shown as
+  Kids), `adventure`, `mystery`, `fantasy` (with sci-fi), `horror`, `romance`, `humor`, `history`,
+  `society`, `philosophy`, `true-stories`, `short-stories` and `plays-poetry`. Use `children` only for
+  books you would hand to a child, not for every book with young characters.
 - `year`: first publication year. Use a negative number for BCE, as `the-art-of-war` does.
 - `[look]`: a Tailwind `from-*-900 to-*-950` pair and a matching hex. Pick ones that aren't already used
   by books of the same author or genre.

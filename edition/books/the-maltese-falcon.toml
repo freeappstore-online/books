@@ -2,6 +2,7 @@ title = "The Maltese Falcon"
 author = "Dashiell Hammett"
 year = 1930
 genre = "Fiction"
+categories = ["mystery"]
 tags = ["classic", "american", "noir", "detective", "mystery"]
 language = 'en'
 author_bio = "American author of hard-boiled detective novels. Former Pinkerton detective."

@@ -2,6 +2,7 @@ title = "Lord Jim"
 author = "Joseph Conrad"
 year = 1900
 genre = "Fiction"
+categories = ["adventure"]
 tags = ["classic", "british", "adventure", "honor", "redemption"]
 language = 'en'
 author_bio = "Polish-British novelist. Master of psychological fiction and political themes."

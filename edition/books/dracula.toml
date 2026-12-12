@@ -2,6 +2,7 @@ title = "Dracula"
 author = "Bram Stoker"
 year = 1897
 genre = "Fiction"
+categories = ["horror"]
 tags = ["horror", "gothic", "classic", "vampire", "victorian"]
 language = 'en'
 author_bio = "Irish author who created the most iconic vampire in literary history, drawing on folklore and Gothic traditions."

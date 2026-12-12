@@ -2,6 +2,7 @@ title = "The Enchiridion"
 author = "Epictetus"
 year = 125
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["philosophy", "stoicism", "ethics", "greek", "wisdom"]
 language = 'en'
 author_bio = "Greek Stoic philosopher, born a slave, whose teachings were recorded by his student Arrian."

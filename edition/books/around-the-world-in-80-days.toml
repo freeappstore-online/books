@@ -2,6 +2,7 @@ title = "Around the World in Eighty Days"
 author = "Jules Verne"
 year = 1873
 genre = "Fiction"
+categories = ["children", "adventure"]
 tags = ["adventure", "classic", "travel", "french"]
 language = 'en'
 author_bio = "French novelist, the father of science fiction, pioneer of adventure and exploration literature."

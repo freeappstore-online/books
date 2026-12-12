@@ -2,6 +2,7 @@ title = "Hard Times"
 author = "Charles Dickens"
 year = 1854
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "industrial", "victorian", "social commentary"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

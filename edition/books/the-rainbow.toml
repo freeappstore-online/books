@@ -2,6 +2,7 @@ title = "The Rainbow"
 author = "D. H. Lawrence"
 year = 1915
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "british", "family", "modernist", "love"]
 language = 'en'
 author_bio = "English novelist and poet. Explored human sexuality and emotional life in industrial England."

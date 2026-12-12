@@ -2,6 +2,7 @@ title = "Aesop's Fables"
 author = "Aesop"
 year = -600
 genre = "Fiction"
+categories = ["children", "short-stories"]
 tags = ["classic", "ancient", "fables", "children", "moral"]
 language = 'en'
 author_bio = "Greek storyteller credited with a collection of moral fables. May be legendary."

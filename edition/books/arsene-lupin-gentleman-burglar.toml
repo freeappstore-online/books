@@ -2,6 +2,7 @@ title = "Arsène Lupin, Gentleman-Burglar"
 author = "Maurice Leblanc"
 year = 1907
 genre = "Fiction"
+categories = ["mystery", "short-stories"]
 tags = ["mystery", "crime", "french", "short-stories", "heist"]
 language = 'en'
 author_bio = "French novelist, creator of the gentleman thief Arsène Lupin."

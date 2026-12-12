@@ -2,6 +2,7 @@ title = "On the Origin of Species"
 author = "Charles Darwin"
 year = 1859
 genre = "Non-Fiction"
+categories = ["philosophy"]
 tags = ["science", "biology", "evolution", "natural history", "classic"]
 language = 'en'
 author_bio = "English naturalist whose theory of evolution by natural selection transformed biology."

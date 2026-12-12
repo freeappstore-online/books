@@ -2,6 +2,7 @@ title = "Up from Slavery"
 author = "Booker T. Washington"
 year = 1901
 genre = "Non-Fiction"
+categories = ["true-stories"]
 tags = ["autobiography", "american", "history", "education", "slavery"]
 language = 'en'
 author_bio = "American educator and author, born into slavery, founder of the Tuskegee Institute."

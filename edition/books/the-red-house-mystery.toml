@@ -2,6 +2,7 @@ title = "The Red House Mystery"
 author = "A. A. Milne"
 year = 1922
 genre = "Fiction"
+categories = ["mystery"]
 tags = ["classic", "british", "mystery", "detective", "country-house"]
 language = 'en'
 author_bio = "English author best known for Winnie-the-Pooh. Also wrote plays and detective fiction."

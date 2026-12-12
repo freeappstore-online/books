@@ -2,6 +2,7 @@ title = "At the Mountains of Madness"
 author = "H. P. Lovecraft"
 year = 1936
 genre = "Fiction"
+categories = ["fantasy", "horror"]
 tags = ["horror", "weird fiction", "antarctica", "science fiction", "classic"]
 language = 'en'
 author_bio = "American writer of weird fiction whose cosmic horror has influenced generations of writers."

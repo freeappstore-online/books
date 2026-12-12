@@ -2,6 +2,7 @@ title = "The Sorrows of Young Werther"
 author = "Johann Wolfgang von Goethe"
 year = 1774
 genre = "Fiction"
+categories = ["romance"]
 tags = ["classic", "german", "romanticism", "epistolary", "love"]
 language = 'en'
 author_bio = "German poet, novelist, playwright and scientist, the towering figure of German literature."

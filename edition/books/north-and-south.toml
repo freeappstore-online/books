@@ -2,6 +2,7 @@ title = "North and South"
 author = "Elizabeth Gaskell"
 year = 1855
 genre = "Fiction"
+categories = ["romance", "society"]
 tags = ["classic", "british", "romance", "industrial", "social commentary"]
 language = 'en'
 author_bio = "English novelist and biographer of Charlotte Bronte. Chronicled Victorian industrial life."

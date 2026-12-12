@@ -2,6 +2,7 @@ title = "Faust, Part One"
 author = "Johann Wolfgang von Goethe"
 year = 1808
 genre = "Drama"
+categories = ["plays-poetry"]
 tags = ["classic", "german", "tragedy", "devil", "verse drama"]
 language = 'en'
 author_bio = "German poet, novelist, playwright and scientist, the towering figure of German literature."

@@ -2,6 +2,7 @@ title = "Little Women"
 author = "Louisa May Alcott"
 year = 1868
 genre = "Fiction"
+categories = ["children", "society"]
 tags = ["classic", "american", "coming of age", "family", "feminist"]
 language = 'en'
 author_bio = "American novelist and poet, best known for her semi-autobiographical novel about four sisters."

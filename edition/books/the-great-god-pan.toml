@@ -2,6 +2,7 @@ title = "The Great God Pan"
 author = "Arthur Machen"
 year = 1894
 genre = "Fiction"
+categories = ["horror"]
 tags = ["horror", "supernatural", "gothic", "novella", "classic"]
 language = 'en'
 author_bio = "Welsh author and mystic, a pioneer of supernatural and horror fiction."

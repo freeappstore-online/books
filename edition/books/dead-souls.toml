@@ -2,6 +2,7 @@ title = "Dead Souls"
 author = "Nikolai Gogol"
 year = 1842
 genre = "Fiction"
+categories = ["humor", "society"]
 tags = ["classic", "russian", "satire", "social", "picaresque"]
 language = 'en'
 author_bio = "Ukrainian-born Russian novelist and playwright. Master of satire and the grotesque."

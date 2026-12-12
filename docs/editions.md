@@ -48,6 +48,8 @@ language. A build for a language without a locale file fails.
 - **Formats** (`src/locales/locale.ts`): numbers, BCE years ("800 a. C."), reading times (`books.json`
   has `readMinutes`), and genre labels. `genre` in a book file is one of the fixed keys `Fiction`,
   `Non-Fiction`, `Drama` and `Poetry`, whatever the edition's language; tags are written in it.
+  `categories` (optional) are fixed keys too, labelled by the locale; an edition whose books list none
+  shows no category buttons.
 - **The static pages** (`index.html`, the book pages) take their words from the same locale:
   `vite.config.ts` reads the locale file from disk and passes it to `bookPage`.
 - **Checks:** `test/unit/locales.test.ts` fails when a locale's keys or placeholders differ from

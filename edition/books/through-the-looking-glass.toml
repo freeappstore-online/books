@@ -2,6 +2,7 @@ title = "Through the Looking-Glass"
 author = "Lewis Carroll"
 year = 1871
 genre = "Fiction"
+categories = ["children", "fantasy"]
 tags = ["classic", "children", "fantasy", "british", "nonsense"]
 language = 'en'
 author_bio = "English writer, mathematician, and photographer. Known for his wordplay and imaginative fiction."

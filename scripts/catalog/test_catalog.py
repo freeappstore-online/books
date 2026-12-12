@@ -238,6 +238,7 @@ class BookFiles(unittest.TestCase):
 
     def test_a_good_book_passes(self):
         books._validate("x", self.GOOD)
+        books._validate("x", {**self.GOOD, "categories": ["children", "fantasy"]})
         books._validate("x", {**self.GOOD, "source": {"none": "kept"}, "cover": {"commons": "F.jpg", "crop": [0, 0, 1, 1]}})
 
     def test_document_cover_page_is_validated(self):
@@ -258,6 +259,7 @@ class BookFiles(unittest.TestCase):
         for change, message in [({"year": "1900"}, "year must be a int"),
                                 ({"subtitle": "S"}, "unknown key(s) subtitle"),
                                 ({"genre": "Novel"}, "genre must be one of Fiction, Non-Fiction, Drama, Poetry"),
+                                ({"categories": ["kids"]}, "categories must be among children, adventure"),
                                 ({"source": {"gutenberg": 1, "strat": "X"}}, "unknown [source] option(s) strat"),
                                 ({"source": {"gutenberg": 1, "none": "kept"}}, "exactly one of"),
                                 ({"cover": {"commons": "F.jpg", "none": "why"}}, "[cover] holds"),

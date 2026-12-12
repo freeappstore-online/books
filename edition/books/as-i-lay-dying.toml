@@ -2,6 +2,7 @@ title = "As I Lay Dying"
 author = "William Faulkner"
 year = 1930
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "modernist", "southern-gothic", "family"]
 language = 'en'
 author_bio = "American novelist. Nobel Prize in Literature 1949. Master of experimental narrative and the American South."

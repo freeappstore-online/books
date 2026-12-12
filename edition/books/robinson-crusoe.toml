@@ -2,6 +2,7 @@ title = "Robinson Crusoe"
 author = "Daniel Defoe"
 year = 1719
 genre = "Fiction"
+categories = ["adventure"]
 tags = ["classic", "adventure", "survival", "british", "island"]
 language = 'en'
 author_bio = "English writer and journalist. Considered a founder of the English novel."

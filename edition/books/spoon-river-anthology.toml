@@ -2,6 +2,7 @@ title = "Spoon River Anthology"
 author = "Edgar Lee Masters"
 year = 1915
 genre = "Poetry"
+categories = ["plays-poetry"]
 tags = ["classic", "american", "small town", "epitaphs", "free verse"]
 language = 'en'
 author_bio = "American poet, biographer and lawyer, best known for Spoon River Anthology."

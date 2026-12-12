@@ -2,6 +2,7 @@ title = "The Ambassadors"
 author = "Henry James"
 year = 1903
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "american", "psychological", "europe", "paris"]
 language = 'en'
 author_bio = "American-British novelist. Master of psychological fiction and the literary novella."

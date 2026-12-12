@@ -2,6 +2,7 @@ title = "Bleak House"
 author = "Charles Dickens"
 year = 1853
 genre = "Fiction"
+categories = ["mystery", "society"]
 tags = ["classic", "british", "social", "legal", "victorian"]
 language = 'en'
 author_bio = "English novelist who created some of the world's best-known fictional characters."

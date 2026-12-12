@@ -2,6 +2,7 @@ title = "Heart of Darkness"
 author = "Joseph Conrad"
 year = 1899
 genre = "Fiction"
+categories = ["society"]
 tags = ["classic", "colonialism", "novella", "adventure"]
 language = 'en'
 author_bio = "Polish-British novelist regarded as one of the greatest English-language writers."

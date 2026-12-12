@@ -2,6 +2,7 @@ title = "The Mystery of Edwin Drood"
 author = "Charles Dickens"
 year = 1870
 genre = "Fiction"
+categories = ["mystery"]
 tags = ["classic", "british", "mystery", "victorian", "unfinished"]
 language = 'en'
 author_bio = "English novelist and social critic, the greatest of the Victorian era."

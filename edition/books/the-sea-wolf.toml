@@ -2,6 +2,7 @@ title = "The Sea-Wolf"
 author = "Jack London"
 year = 1904
 genre = "Fiction"
+categories = ["adventure"]
 tags = ["classic", "american", "adventure", "sea", "philosophy"]
 language = 'en'
 author_bio = "American novelist and journalist, pioneer of commercial fiction and an innovator in science fiction."
